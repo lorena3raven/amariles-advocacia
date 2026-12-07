@@ -1,0 +1,27 @@
+/* Paleta oficial (Manual da Marca, RGB) e tokens gerais */
+:root {
+  color-scheme: light;
+  --azul: #43647e;          /* Azul: títulos e botões */
+  --azul-escuro: #485c6b;   /* Azul Escuro */
+  --azul-profundo: #24384a; /* derivado: Início e Sucessões */
+  --azul-noite: #1b2a37;    /* derivado: rodapé */
+  --fendi-escuro: #a1a292;  /* linhas e detalhes */
+  --fendi: #d1d1ca;
+  --fendi-claro: #e8e8e2;   /* fundo da Consultoria */
+  --oliva-texto: #64665a;   /* oliva legível sobre fundo claro */
+  --branco: #ffffff;
+  --off: #f6f5f1;           /* off-white */
+  --tinta: #26313a;         /* texto corrido */
+  --tinta-suave: #4a5560;
+  --claro: #e6eaec;         /* texto sobre azul */
+  --claro-suave: #b9c3ca;
+
+  --serif: "Cormorant Garamond", "Cormorant", Garamond, "Times New Roman", serif;
+  --sans: "Montserrat", "Segoe UI", Arial, sans-serif;
+
+  --largura: 1200px;
+  --gutter: max(5vw, 16px);
+  --raio: 6px;
+  --sombra: 0 24px 60px -28px rgba(27, 42, 55, .45);
+  --topo: 84px;             /* altura do cabeçalho */
+}
