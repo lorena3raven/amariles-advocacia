@@ -1,3 +1,28 @@
+/* Fontes locais */
+@font-face {
+  font-family: 'Quiche Sans';
+  src: url('../fonts/QuicheSans-Light.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Quiche Sans';
+  src: url('../fonts/QuicheSans-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Quiche Sans';
+  src: url('../fonts/QuicheSans-Bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
 /* Paleta oficial (Manual da Marca, RGB) e tokens gerais */
 :root {
   color-scheme: light;
@@ -16,7 +41,7 @@
   --claro: #e6eaec;         /* texto sobre azul */
   --claro-suave: #b9c3ca;
 
-  --serif: "Cormorant Garamond", "Cormorant", Garamond, "Times New Roman", serif;
+  --serif: "Quiche Sans", Garamond, "Times New Roman", serif;
   --sans: "Montserrat", "Segoe UI", Arial, sans-serif;
 
   --largura: 1200px;
