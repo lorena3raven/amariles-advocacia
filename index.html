@@ -49,20 +49,23 @@
 
   <!-- ============ 1. INÍCIO ============ -->
   <section class="inicio" id="inicio" aria-labelledby="inicio-titulo">
+    <div class="inicio-fundo"></div>
+    
     <div class="inicio-palco">
       <div class="inicio-texto">
         <p class="rotulo rotulo-claro">Amariles Valente Advocacia</p>
-        <h1 id="inicio-titulo">Direito de Família e Sucessões</h1>
+        <!-- Título com quebra manual em duas linhas -->
+        <h1 id="inicio-titulo">Direito de Família<br>e Sucessões</h1>
         <p class="inicio-apoio">Advocacia e consultoria jurídica em São Paulo</p>
         <div class="inicio-acoes">
-          <a class="botao botao-claro" href="#familia">Conheça as áreas de atuação</a>
+          <a class="botao" style="background: #8c8e7a; border-color: #8c8e7a; color: #fff;" href="#familia">Áreas de atuação</a>
           <a class="link-claro" href="#sobre">Sobre a advogada</a>
         </div>
       </div>
 
-      <!-- Retrato oficial. Para trocar, substitua public/images/amariles-inicio.jpg -->
+      <!-- Retrato oficial -->
       <figure class="inicio-foto">
-        <img src="images/amariles-inicio.jpg" alt="Amariles Valente Chaves, advogada, de braços cruzados em estúdio" width="1000" height="1350" fetchpriority="high">
+        <img src="images/foto-capa.png" alt="Amariles Valente Chaves, advogada" width="800" height="1200" fetchpriority="high">
       </figure>
     </div>
 
@@ -105,8 +108,7 @@
         <p class="nota">Alguns exemplos de temas da área.</p>
       </div>
 
-      <!-- LISTA EDITÁVEL: cada <li> é um tema. Para incluir, copie um <li> inteiro;
-           para remover, apague o <li>. Título em <h3>, descrição em <p>. -->
+      <!-- LISTA EDITÁVEL -->
       <ul class="lista-familia">
         <li>
           <h3>Casamento e união estável</h3>
@@ -141,7 +143,7 @@
         <p>Atuação em questões de transmissão patrimonial e sucessão familiar, da organização prévia do patrimônio à regularização dos bens após o falecimento. Exemplos de temas da área:</p>
       </div>
 
-      <!-- LISTA EDITÁVEL: cada bloco <div class="tema"> é um tema. -->
+      <!-- LISTA EDITÁVEL -->
       <dl class="temas-sucessoes">
         <div class="tema">
           <dt>Inventário</dt>
@@ -191,8 +193,6 @@
       <h2 id="contato-titulo">Fale com o escritório</h2>
       <p class="contato-apoio">Atendimento em São Paulo. Acompanhe e envie sua mensagem pelos canais oficiais.</p>
 
-      <!-- Os itens com data-campo ficam ocultos até que o valor seja preenchido
-           em src/scripts/contato.js (objeto CONTATO). -->
       <dl class="contato-lista">
         <div>
           <dt>Localização</dt>
