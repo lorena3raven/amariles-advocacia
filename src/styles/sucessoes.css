@@ -1,6 +1,15 @@
 /* 4. Direito das Sucessões: azul profundo, texto claro, nome da área ao fundo */
 .sucessoes { position: relative; overflow: hidden; background: var(--azul-profundo); color: var(--claro); }
-.sucessoes-in { position: relative; z-index: 1; max-width: var(--largura); margin: 0 auto; padding: clamp(80px, 9vw, 130px) var(--gutter) clamp(120px, 13vw, 190px); }
+
+/* Reduzi o padding-top de 80px para 40px */
+.sucessoes-in { 
+  position: relative; 
+  z-index: 1; 
+  max-width: var(--largura); 
+  margin: 0 auto; 
+  padding: clamp(40px, 5vw, 60px) var(--gutter) clamp(120px, 13vw, 190px); 
+}
+
 .sucessoes h2, .sucessoes dt { color: #fff; }
 .sucessoes :focus-visible { outline-color: #fff; }
 
