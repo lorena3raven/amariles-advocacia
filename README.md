@@ -1,54 +1,110 @@
-# Amariles Valente Advocacia
+markdown
+<div align="center">
 
-Site institucional de página única: Direito de Família e Sucessões e consultoria jurídica em São Paulo.
+  # Amariles Valente Advocacia
 
-Feito com HTML, CSS e JavaScript simples, usando o [Vite](https://vitejs.dev/) só para rodar e gerar a versão final.
+  Site institucional de página única (One Page) focado em Direito de Família e Sucessões e consultoria jurídica em São Paulo.
+  
+  [![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com/)
+  [![Vite](https://img.shields.io/badge/Vite-B73BFE?style=for-the-badge&logo=vite&logoColor=FFD62E)](https://vitejs.dev/)
+  [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)]()
+  [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)]()
+  [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)]()
+</div>
 
-## Como rodar
+<br>
 
-Precisa do [Node.js](https://nodejs.org/) instalado.
+## 📋 Sobre o Projeto
 
-```bash
-npm install      # só na primeira vez
-npm run dev      # abre o site em http://localhost:5173
-npm run build    # gera a versão final na pasta dist/
-npm run preview  # mostra a versão final antes de publicar
-```
+Este projeto foi desenvolvido para apresentar de forma elegante, moderna e responsiva os serviços jurídicos da advogada Amariles Valente. O site conta com uma navegação fluida, design sofisticado (utilizando paleta de cores e tipografia personalizadas) e foco em acessibilidade.
 
-Para publicar, envie o conteúdo da pasta `dist/` para a hospedagem.
+## ✨ Funcionalidades
 
-## Estrutura
+- **Design Responsivo:** Adaptado para desktops, tablets e celulares.
+- **Navegação Suave:** Rolagem animada entre as seções.
+- **Menu Mobile:** Menu hambúrguer interativo para dispositivos móveis.
+- **Acessibilidade:** Estrutura semântica, foco visível e links de atalho (Skip to content).
+- **Performance:** Otimização de imagens e carregamento rápido com Vite.
+- **Fontes Locais:** Uso da fonte Quiche Sans (hospedada localmente) e Montserrat (Google Fonts).
 
-```
+## 🚀 Tecnologias Utilizadas
+
+- **[Vite](https://vitejs.dev/):** Build tool e servidor de desenvolvimento.
+- **HTML5 & CSS3:** Estrutura e estilização (Flexbox, CSS Grid, Variáveis CSS).
+- **JavaScript (Vanilla):** Lógica do menu, contatos dinâmicos e efeitos visuais.
+- **[Vercel](https://vercel.com/):** Hospedagem e deploy contínuo.
+
+## 📁 Estrutura de Pastas
+
+```text
 amariles-site/
-├── index.html              Todo o conteúdo das seis seções
 ├── public/
-│   └── images/             Logos (e, depois, o retrato oficial)
+│   └── images/             # Imagens do site (logos, retratos, fundos)
 ├── src/
-│   ├── main.js             Junta os estilos e os scripts
+│   ├── fonts/              # Arquivos da fonte Quiche Sans (.otf)
 │   ├── scripts/
-│   │   ├── contato.js      WhatsApp, e-mail e OAB (preencha aqui)
-│   │   ├── imagens.js      Logo (.webp → .jpg → texto) e retrato
-│   │   └── menu.js         Menu do celular, rolagem e seção ativa
-│   └── styles/
-│       ├── variaveis.css   Cores da marca e fontes
-│       ├── base.css        Reset, foco, botões e rótulos
-│       ├── cabecalho.css
-│       ├── inicio.css      1. Início
-│       ├── sobre.css       2. Sobre Amariles
-│       ├── familia.css     3. Direito de Família
-│       ├── sucessoes.css   4. Direito das Sucessões
-│       ├── consultoria.css 5. Consultoria jurídica
-│       ├── contato.css     6. Contato
-│       └── rodape.css
+│   │   ├── contato.js      # Lógica de exibição de WhatsApp, e-mail e OAB
+│   │   ├── imagens.js      # Fallback da logo e desenho dos raios
+│   │   └── menu.js         # Menu mobile, scroll suave e seção ativa
+│   ├── styles/
+│   │   ├── variaveis.css   # Cores da marca, fontes e tokens globais
+│   │   ├── base.css        # Reset, tipografia, botões e acessibilidade
+│   │   ├── cabecalho.css   # Estilos do header e menu
+│   │   ├── inicio.css      # Seção 1: Início (Hero)
+│   │   ├── sobre.css       # Seção 2: Sobre Amariles
+│   │   ├── familia.css     # Seção 3: Direito de Família
+│   │   ├── sucessoes.css   # Seção 4: Direito das Sucessões
+│   │   ├── consultoria.css # Seção 5: Consultoria Jurídica
+│   │   ├── contato.css     # Seção 6: Contato
+│   │   └── rodape.css      # Estilos do rodapé
+│   └── main.js             # Ponto de entrada (importa estilos e scripts)
+├── index.html              # Todo o conteúdo do site (One Page)
 ├── package.json
-└── vite.config.js
+├── vite.config.js
+└── README.md
 ```
 
-## Edições comuns
+## 🛠️ Como Rodar o Projeto Localmente
 
-- **Textos e temas das áreas:** em `index.html`. Na lista de Família, cada tema é um `<li>`; em Sucessões, cada tema é um `<div class="tema">`. Copie ou apague o bloco inteiro.
-- **WhatsApp, e-mail e OAB:** preencha o objeto `CONTATO` em `src/scripts/contato.js`. Campos vazios não aparecem.
-- **Retrato oficial:** salve a foto como `public/images/retrato-amariles.jpg` e descomente a linha `<img>` indicada em `index.html`.
-- **Logo em .webp:** salve `Logotipo_Oficial_AV_JPG.webp` em `public/images/`. Sem ele, o site usa o `.jpg`.
-- **Cores:** `src/styles/variaveis.css` (paleta do Manual da Marca).
+Você precisará do [Node.js](https://nodejs.org/) instalado em sua máquina.
+
+1. Clone o repositório:
+   ```bash
+   git clone https://github.com/seu-usuario/amariles-site.git
+   ```
+2. Acesse a pasta do projeto:
+   ```bash
+   cd amariles-site
+   ```
+3. Instale as dependências:
+   ```bash
+   npm install
+   ```
+4. Inicie o servidor de desenvolvimento:
+   ```bash
+   npm run dev
+   ```
+5. Abra `http://localhost:5173` no seu navegador.
+
+## ⚙️ Edições Comuns
+
+- **Textos e temas das áreas:** Altere diretamente no `index.html`.
+- **WhatsApp, e-mail e OAB:** Preencha o objeto `CONTATO` em `src/scripts/contato.js`. Campos vazios não aparecem no site.
+- **Cores e Fontes:** Altere as variáveis no arquivo `src/styles/variaveis.css`.
+- **Imagens:** Substitua os arquivos na pasta `public/images/`.
+
+## 🌐 Deploy
+
+O deploy é feito automaticamente via **Vercel** a cada `push` na branch `main`. 
+Para gerar a versão de produção manualmente:
+```bash
+npm run build
+```
+Os arquivos otimizados estarão na pasta `dist/`.
+
+---
+
+<div align="center">
+  <p>Desenvolvido por <strong>Paula Melo</strong></p>
+  <p>📧 Contato: <a href="mailto:paulamelo2404@gmail.com">paulamelo2404@gmail.com</a></p>
+</div>
