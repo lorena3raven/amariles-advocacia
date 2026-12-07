@@ -17,7 +17,6 @@
 <header class="topo" id="topo">
   <div class="topo-in">
     <a class="marca" href="#inicio" aria-label="Amariles Valente Advocacia, voltar ao início">
-      <!-- Logo oficial: tenta o .webp; sem ele, usa o .jpg; sem os dois, mostra o nome em texto. -->
       <img class="marca-img"
            src="images/Logotipo_Oficial_AV_JPG.webp"
            data-alternativa="images/Logotipo_Oficial_AV_JPG.jpg"
@@ -54,7 +53,6 @@
     <div class="inicio-palco">
       <div class="inicio-texto">
         <p class="rotulo rotulo-claro">Amariles Valente Advocacia</p>
-        <!-- Título com quebra manual em duas linhas -->
         <h1 id="inicio-titulo">Direito de Família<br>e Sucessões</h1>
         <p class="inicio-apoio">Advocacia e consultoria jurídica em São Paulo</p>
         <div class="inicio-acoes">
@@ -63,13 +61,11 @@
         </div>
       </div>
 
-      <!-- Retrato oficial -->
       <figure class="inicio-foto">
         <img src="images/foto-capa.png" alt="Amariles Valente Chaves, advogada" width="800" height="1200" fetchpriority="high">
       </figure>
     </div>
 
-    <!-- Faixa de informações -->
     <ul class="faixa">
       <li><strong>1999</strong><span>Formada em Direito</span></li>
       <li><strong>OAB/SP</strong><span>Integrante da Comissão de Direito de Família</span></li>
@@ -82,9 +78,11 @@
   <section class="sobre" id="sobre" aria-labelledby="sobre-titulo">
     <div class="sobre-in">
       <figure class="sobre-foto">
+        <!-- Mantive o SVG dos raios para não quebrar o JS, mas ele está oculto no CSS -->
         <svg class="sobre-raios" viewBox="0 0 600 600" aria-hidden="true" focusable="false"></svg>
         <div class="oval">
-          <img src="images/amariles-sobre.jpg" alt="Amariles Valente Chaves sorrindo" width="800" height="960" loading="lazy">
+          <!-- Foto recortada em PNG -->
+          <img src="images/amariles-sobre.png" alt="Amariles Valente Chaves sorrindo" width="800" height="960" loading="lazy">
         </div>
       </figure>
 
@@ -108,7 +106,6 @@
         <p class="nota">Alguns exemplos de temas da área.</p>
       </div>
 
-      <!-- LISTA EDITÁVEL -->
       <ul class="lista-familia">
         <li>
           <h3>Casamento e união estável</h3>
@@ -143,7 +140,6 @@
         <p>Atuação em questões de transmissão patrimonial e sucessão familiar, da organização prévia do patrimônio à regularização dos bens após o falecimento. Exemplos de temas da área:</p>
       </div>
 
-      <!-- LISTA EDITÁVEL -->
       <dl class="temas-sucessoes">
         <div class="tema">
           <dt>Inventário</dt>
