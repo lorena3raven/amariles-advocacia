@@ -15,7 +15,7 @@
 .menu a:hover, .menu a[aria-current="true"] { color: var(--azul); }
 .menu a:hover::after, .menu a[aria-current="true"]::after { transform: scaleX(1); }
 
-.botao-topo { min-height: 44px; padding: 10px 22px; font-size: 14px; }
+.botao-topo { min-height: 44px; padding: 10px 22px; font-size: 14px; white-space: nowrap; }
 
 /* Botão do menu (celular) */
 .menu-botao { display: none; align-items: center; gap: 10px; min-height: 44px; padding: 0 14px; background: none; border: 1px solid var(--fendi-escuro); border-radius: var(--raio); color: var(--azul); font: 500 14px var(--sans); cursor: pointer; }
@@ -39,10 +39,40 @@
 
 @media (max-width: 640px) {
   :root { --topo: 70px; }
-  .marca-img { height: 46px; }
-  .botao-topo { display: none; }
-}
-
-@media (max-width: 380px) {
+  
+  /* 1. LOGO: Diminuída para caber */
+  .marca-img { height: 38px; } 
+  
+  /* 2. CONTAINER: Alinha tudo e distribui o espaço */
+  .topo-in { 
+    gap: 12px; 
+    padding: 0 12px; 
+    justify-content: space-between; 
+  }
+  
+  /* 3. BOTÃO: Anula o width: 100% do base.css e deixa compacto */
+  .botao-topo { 
+    display: inline-flex;
+    width: auto; /* OBRIGATÓRIO: impede que ele ocupe a tela toda */
+    flex: 0 0 auto;
+    padding: 6px 10px; 
+    font-size: 11px; 
+    min-height: 32px; 
+    background: transparent; 
+    color: var(--azul); 
+    border: 1px solid var(--fendi-escuro); 
+    white-space: nowrap;
+    margin: 0;
+  }
+  
+  .botao-topo:active { background: var(--off); }
+  
+  /* 4. MENU: Garante que não seja esmagado */
+  .menu-botao { 
+    flex: 0 0 auto; 
+    padding: 0 10px; 
+    min-height: 36px;
+  }
+  
   .menu-rotulo { display: none; }
 }

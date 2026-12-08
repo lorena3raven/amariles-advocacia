@@ -34,7 +34,8 @@ section[tabindex="-1"]:focus { outline: none; }
 .marca-dagua { position: absolute; left: 50%; bottom: -0.18em; transform: translateX(-50%); font-family: var(--serif); font-weight: 500; font-size: clamp(80px, 15vw, 230px); line-height: 1; white-space: nowrap; pointer-events: none; user-select: none; z-index: 0; }
 
 @media (max-width: 520px) {
-  .botao { width: 100%; }
+  /* A MUDANÇA ESTÁ AQUI: Aplica 100% de largura, EXCETO para o botão do topo */
+  .botao:not(.botao-topo) { width: 100%; }
 }
 
 @media (prefers-reduced-motion: reduce) {
