@@ -7,15 +7,10 @@
   margin: 0 auto -80px; 
   max-width: var(--largura); 
   background-color: var(--branco); 
-  
   background-image: url('/images/favicon.png'); 
   background-repeat: no-repeat;
-  
-  /* Ajuste: mais para baixo (bottom) e menos para fora */
   background-position: left -40px bottom -20px; 
-  /* Ajuste: imagem maior */
   background-size: 500px; 
-  
   border-radius: var(--raio); 
   box-shadow: var(--sombra); 
   padding: clamp(32px, 5vw, 64px); 
@@ -26,7 +21,6 @@
   overflow: hidden; 
 }
 
-/* Degradê para a opacidade ideal que você aprovou */
 .painel::before {
   content: "";
   position: absolute;
@@ -59,23 +53,68 @@
 .lista-familia p { margin: 0; color: var(--tinta-suave); font-size: 15px; }
 
 @media (max-width: 860px) {
-  .painel { 
-    grid-template-columns: minmax(0, 1fr); 
-    top: -56px; 
-    margin-bottom: -56px; 
-    gap: 40px; 
-    /* Ajuste no mobile também */
-    background-position: left -20px bottom -20px;
-    background-size: 300px;
-  }
-  .painel::before { 
-    background: linear-gradient(180deg, rgba(255,255,255,0.75) 40%, rgba(255,255,255,0.4) 100%); 
-  }
+  .painel { grid-template-columns: minmax(0, 1fr); top: -56px; margin-bottom: -56px; gap: 40px; }
 }
 
+/* --- VERSÃO MOBILE --- */
 @media (max-width: 520px) {
   .familia { padding: 0 12px; }
-  .painel { padding: 24px 16px; }
-  .lista-familia li { grid-template-columns: minmax(0, 1fr); gap: 6px; padding: 16px 0; }
-  .lista-familia li:hover { padding-left: 0; }
+  
+  .painel { 
+    padding: 32px 20px; 
+    top: -56px; 
+    margin-bottom: -56px;
+    background-size: 250px; 
+    background-position: left -10px bottom -10px;
+  }
+
+  .familia-cab h2 { 
+    font-size: 32px; 
+    margin-bottom: 12px; 
+  }
+  
+  .familia-cab p:not(.rotulo) { 
+    margin-bottom: 0; 
+  }
+
+  .familia-cab .nota { 
+    display: none; 
+  }
+
+  .lista-familia { 
+    border-top: none; 
+    margin-top: 0; 
+  }
+
+  .lista-familia li { 
+    grid-template-columns: minmax(0, 1fr); 
+    gap: 8px; 
+    padding: 20px 0; 
+    border-bottom: 1px solid var(--fendi); 
+  }
+
+  .lista-familia li:first-child {
+    padding-top: 24px; 
+  }
+
+  .lista-familia h3 { 
+    font-size: 24px; 
+    line-height: 1.1;
+  }
+
+  .lista-familia p { 
+    font-size: 15px; 
+    line-height: 1.6; 
+    padding-left: 16px; 
+    border-left: 2px solid var(--fendi-escuro); 
+    margin-top: 8px;
+  }
+
+  .lista-familia li:hover { 
+    padding-left: 0; 
+  }
+  
+  .lista-familia li:last-child { 
+    border-bottom: none; 
+  }
 }
