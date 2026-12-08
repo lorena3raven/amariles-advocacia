@@ -7,7 +7,26 @@
 .contato-lista > div { padding: 22px 26px; border-left: 1px solid var(--fendi); }
 .contato-lista > div:first-child { border-left: 0; }
 .contato-lista > div[hidden] { display: none; }
-.contato-lista dt { font-family: var(--sans); font-size: 13px; font-weight: 600; color: var(--oliva-texto); letter-spacing: 0; margin-bottom: 4px; }
+
+/* --- INÍCIO DA ALTERAÇÃO DOS ÍCONES --- */
+.contato-lista dt { 
+  font-family: var(--sans); 
+  font-size: 13px; 
+  font-weight: 600; 
+  color: var(--oliva-texto); 
+  letter-spacing: 0; 
+  margin-bottom: 4px; 
+  display: flex;       /* Faz o ícone e o texto ficarem na mesma linha */
+  align-items: center; /* Centraliza o ícone verticalmente com o texto */
+}
+
+/* Espaçamento e cor para os ícones SVG que estão no HTML */
+.contato-lista dt svg { 
+  color: var(--oliva-texto);
+  margin-right: 8px; 
+}
+/* --- FIM DA ALTERAÇÃO DOS ÍCONES --- */
+
 .contato-lista dd { margin: 0; font-size: 18px; color: var(--tinta); overflow-wrap: anywhere; }
 .contato-lista a { color: var(--azul); text-decoration-color: var(--fendi-escuro); text-underline-offset: 5px; display: inline-block; padding: 4px 0; }
 .contato-lista a:hover { text-decoration-color: var(--azul); }
