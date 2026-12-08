@@ -1,23 +1,81 @@
-/* 3. Direito de Família: painel branco que atravessa do off-white para o azul */
+/* 3. Direito de Família: painel branco com marca d'água sutil */
 .familia { position: relative; padding: 0 var(--gutter); background: linear-gradient(var(--off) 0 50%, var(--azul-profundo) 50% 100%); }
-.painel { position: relative; top: -80px; margin: 0 auto -80px; max-width: var(--largura); background: var(--branco); border-radius: var(--raio); box-shadow: var(--sombra); padding: clamp(36px, 6vw, 80px); display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(32px, 6vw, 88px); align-items: start; }
 
-.familia-cab p:not(.rotulo) { margin-top: 24px; color: var(--tinta-suave); max-width: 28em; }
+.painel { 
+  position: relative; 
+  top: -80px; 
+  margin: 0 auto -80px; 
+  max-width: var(--largura); 
+  background-color: var(--branco); 
+  
+  background-image: url('/images/favicon.png'); 
+  background-repeat: no-repeat;
+  
+  /* Ajuste: mais para baixo (bottom) e menos para fora */
+  background-position: left -40px bottom -20px; 
+  /* Ajuste: imagem maior */
+  background-size: 500px; 
+  
+  border-radius: var(--raio); 
+  box-shadow: var(--sombra); 
+  padding: clamp(32px, 5vw, 64px); 
+  display: grid; 
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); 
+  gap: clamp(24px, 5vw, 64px); 
+  align-items: start; 
+  overflow: hidden; 
+}
+
+/* Degradê para a opacidade ideal que você aprovou */
+.painel::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(255,255,255,0.75) 40%, rgba(255,255,255,0.3) 100%);
+  z-index: 0;
+  pointer-events: none; 
+}
+
+.familia-cab, .lista-familia {
+  position: relative;
+  z-index: 1;
+}
+
+.familia-cab p:not(.rotulo) { margin-top: 20px; color: var(--tinta-suave); max-width: 28em; }
 .familia-cab .nota { font-size: 14px; color: var(--oliva-texto); margin-top: 8px; }
 
 .lista-familia { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--fendi-escuro); }
-.lista-familia li { display: grid; grid-template-columns: minmax(0, 14em) minmax(0, 1fr); gap: 8px 32px; padding: 24px 0; border-bottom: 1px solid var(--fendi); align-items: baseline; transition: padding .2s; }
+.lista-familia li { 
+  display: grid; 
+  grid-template-columns: minmax(0, 14em) minmax(0, 1fr); 
+  gap: 8px 32px; 
+  padding: 16px 0; 
+  border-bottom: 1px solid var(--fendi); 
+  align-items: baseline; 
+  transition: padding .2s; 
+}
 .lista-familia li:hover { padding-left: 10px; }
-.lista-familia h3 { font-size: clamp(24px, 2.3vw, 30px); }
-.lista-familia p { margin: 0; color: var(--tinta-suave); }
+.lista-familia h3 { font-size: clamp(22px, 2.2vw, 28px); }
+.lista-familia p { margin: 0; color: var(--tinta-suave); font-size: 15px; }
 
 @media (max-width: 860px) {
-  .painel { grid-template-columns: minmax(0, 1fr); top: -56px; margin-bottom: -56px; }
+  .painel { 
+    grid-template-columns: minmax(0, 1fr); 
+    top: -56px; 
+    margin-bottom: -56px; 
+    gap: 40px; 
+    /* Ajuste no mobile também */
+    background-position: left -20px bottom -20px;
+    background-size: 300px;
+  }
+  .painel::before { 
+    background: linear-gradient(180deg, rgba(255,255,255,0.75) 40%, rgba(255,255,255,0.4) 100%); 
+  }
 }
 
 @media (max-width: 520px) {
   .familia { padding: 0 12px; }
-  .painel { padding: 32px 20px; }
-  .lista-familia li { grid-template-columns: minmax(0, 1fr); gap: 6px; padding: 20px 0; }
+  .painel { padding: 24px 16px; }
+  .lista-familia li { grid-template-columns: minmax(0, 1fr); gap: 6px; padding: 16px 0; }
   .lista-familia li:hover { padding-left: 0; }
 }
