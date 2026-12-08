@@ -1,6 +1,6 @@
 /* Base: reset, tipografia, foco e elementos compartilhados */
 *, *::before, *::after { box-sizing: border-box; min-width: 0; }
-html { scroll-behavior: smooth; scroll-padding-top: var(--topo); -webkit-text-size-adjust: 100%; }
+html { background: var(--branco); scroll-behavior: smooth; scroll-padding-top: var(--topo); -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--branco); color: var(--tinta); font: 400 16px/1.7 var(--sans); overflow-x: clip; }
 img { max-width: 100%; height: auto; display: block; }
 figure { margin: 0; }
@@ -40,5 +40,5 @@ section[tabindex="-1"]:focus { outline: none; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  * { transition: none !important; }
+  * { transition: none !important; animation: none !important; }
 }

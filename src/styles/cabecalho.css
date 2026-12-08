@@ -58,14 +58,14 @@
     padding: 6px 10px; 
     font-size: 11px; 
     min-height: 32px; 
-    background: transparent; 
-    color: var(--azul); 
-    border: 1px solid var(--fendi-escuro); 
+    background: var(--azul);
+    color: #fff;
+    border: 1px solid var(--azul);
     white-space: nowrap;
     margin: 0;
   }
-  
-  .botao-topo:active { background: var(--off); }
+
+  .botao-topo:active { background: var(--azul-profundo); border-color: var(--azul-profundo); }
   
   /* 4. MENU: Garante que não seja esmagado */
   .menu-botao { 

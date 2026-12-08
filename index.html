@@ -5,7 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Amariles Valente Advocacia</title>
   <meta name="description" content="Amariles Valente Advocacia: Direito de Família e Sucessões e consultoria jurídica em São Paulo.">
-  
+
+  <!-- Evita a tela branca ao carregar: fundo escuro e página oculta até o CSS chegar -->
+  <style>
+    html { background: #24384a; }
+    html.carregando body { visibility: hidden; }
+  </style>
+  <script>
+    document.documentElement.classList.add("carregando");
+    // Segurança: se o JS falhar, mostra a página mesmo assim
+    setTimeout(function () { document.documentElement.classList.remove("carregando"); }, 3000);
+  </script>
+
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="/images/favicon.png">
   
@@ -22,8 +33,7 @@
   <div class="topo-in">
     <a class="marca" href="#inicio" aria-label="Amariles Valente Advocacia, voltar ao início">
       <img class="marca-img"
-           src="images/Logotipo_Oficial_AV_JPG.webp"
-           data-alternativa="images/Logotipo_Oficial_AV_JPG.jpg"
+           src="images/Logotipo_Oficial_AV_JPG.jpg"
            alt="Amariles Valente Advocacia" width="640" height="347">
       <span class="marca-texto" aria-hidden="true">Amariles Valente <small>Advocacia</small></span>
     </a>
@@ -243,7 +253,13 @@
       <a href="#consultoria">Consultoria</a>
       <a href="#contato">Contato</a>
     </nav>
-    <p class="rodape-nota"><span class="ano"></span> Amariles Valente Advocacia. São Paulo, SP. Conteúdo de caráter informativo.</p>
+    <div class="rodape-base">
+      <p class="rodape-nota"><span class="ano"></span> Amariles Valente Advocacia. São Paulo, SP. Conteúdo de caráter informativo.</p>
+      <p class="rodape-creditos">Desenvolvido por
+        <a href="https://www.instagram.com/design.lorena/" target="_blank" rel="noopener">Lorena Ravena</a> e
+        <a href="https://github.com/paulamelo2404" target="_blank" rel="noopener">Paula Melo</a>
+      </p>
+    </div>
   </div>
 </footer>
 

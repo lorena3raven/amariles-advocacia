@@ -6,7 +6,10 @@
 .rodape-menu { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px 28px; }
 .rodape-menu a { color: var(--claro); font-size: 14px; text-decoration: none; padding: 10px 0; }
 .rodape-menu a:hover { color: #fff; text-decoration: underline; text-underline-offset: 6px; }
-.rodape-nota { grid-column: 1 / -1; margin: 0; padding-top: 22px; border-top: 1px solid rgba(209, 209, 202, .2); font-size: 13px; color: #9aa6ae; }
+.rodape-base { grid-column: 1 / -1; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; padding-top: 22px; border-top: 1px solid rgba(209, 209, 202, .2); font-size: 13px; color: #9aa6ae; }
+.rodape-nota, .rodape-creditos { margin: 0; }
+.rodape-creditos a { color: var(--claro); text-decoration: underline; text-decoration-color: rgba(209, 209, 202, .35); text-underline-offset: 4px; }
+.rodape-creditos a:hover { color: #fff; text-decoration-color: #fff; }
 
 @media (max-width: 640px) {
   .rodape-in { grid-template-columns: minmax(0, 1fr); }

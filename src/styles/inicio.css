@@ -1,8 +1,11 @@
 /* 1. Início: fundo com imagem e retrato sobreposto */
-.inicio { position: relative; background: var(--azul-profundo); color: var(--claro); overflow: hidden; }
+/* --base: faixa clara no pé do Início, atrás do quadro branco.
+   O fundo azul e a imagem param antes dela, senão sobra uma linha escura fina na borda.
+   O padding-bottom dá espaço para a sombra do quadro não ser cortada. */
+.inicio { --base: calc(64px + 56px); position: relative; background: linear-gradient(var(--azul-profundo), var(--azul-profundo)) top / 100% calc(100% - var(--base)) no-repeat, var(--off); color: var(--claro); overflow: hidden; padding-bottom: 56px; }
 
 /* A imagem de fundo */
-.inicio-fundo { position: absolute; inset: 0; background-image: url('/images/fundo.jpg'); background-size: cover; background-position: center 15%; z-index: 0; }
+.inicio-fundo { position: absolute; inset: 0 0 var(--base) 0; background-image: url('/images/fundo.jpg'); background-size: cover; background-position: center 15%; z-index: 0; }
 
 /* Degradê escuro para legibilidade */
 .inicio-fundo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(27, 42, 55, 0.95) 0%, rgba(27, 42, 55, 0.7) 50%, rgba(27, 42, 55, 0.2) 100%); }
@@ -40,7 +43,7 @@
 .faixa strong { font-family: var(--serif); font-size: 24px; font-weight: 600; color: var(--azul); line-height: 1.15; }
 .faixa span { font-size: 14px; color: var(--tinta-suave); line-height: 1.5; }
 
-.inicio::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 64px; background: var(--off); z-index: 0; }
+.inicio::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: var(--base); background: var(--off); z-index: 0; }
 
 @media (max-width: 900px) {
   .faixa { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -57,7 +60,7 @@
   .inicio-fundo::after { background: linear-gradient(180deg, rgba(27, 42, 55, 0.95) 0%, rgba(27, 42, 55, 0.8) 60%, rgba(27, 42, 55, 0.4) 100%); }
   .inicio-foto { justify-self: center; width: min(90%, 380px); margin-top: 20px; max-height: none; }
   .faixa { margin-top: -40px; }
-  .inicio::after { height: 40px; }
+  .inicio { --base: calc(40px + 56px); }
 }
 
 @media (max-width: 520px) {
