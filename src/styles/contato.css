@@ -81,3 +81,41 @@
   }
   .contato-item:last-child { border-bottom: none; }
 }
+
+/* Bloco de Endereço Centralizado */
+.contato-endereco {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: -16px auto 48px; /* Puxa para perto da barra azul */
+  text-align: center;
+}
+
+/* Ícone maior e destacado */
+.contato-endereco svg {
+  color: var(--azul);
+  width: 32px;
+  height: 32px;
+  margin-bottom: 4px;
+}
+
+/* A palavra Localização */
+.contato-endereco span {
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--oliva-texto);
+}
+
+/* O texto do endereço */
+.contato-endereco p {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--tinta-suave);
+}
