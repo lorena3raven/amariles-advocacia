@@ -41,7 +41,9 @@
   --claro: #e6eaec;         /* texto sobre azul */
   --claro-suave: #b9c3ca;
 
+  /* Fontes: --serif agora é a Quiche Sans (para títulos e destaques) */
   --serif: "Quiche Sans", Garamond, "Times New Roman", serif;
+  /* --sans continua sendo a Montserrat para textos corridos */
   --sans: "Montserrat", "Segoe UI", Arial, sans-serif;
 
   --largura: 1200px;
