@@ -1,11 +1,11 @@
-/* Base: reset, tipografia, foco e elementos compartilhados */
+/* Base: reset, tipografia, foco, botões e rótulos */
 *, *::before, *::after { box-sizing: border-box; min-width: 0; }
-html { background: var(--branco); scroll-behavior: smooth; scroll-padding-top: var(--topo); -webkit-text-size-adjust: 100%; }
-body { margin: 0; background: var(--branco); color: var(--tinta); font: 400 16px/1.7 var(--sans); overflow-x: clip; }
+html { background: var(--papel); scroll-behavior: smooth; scroll-padding-top: var(--topo); -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--papel); color: var(--tinta); font: 400 16.5px/1.7 var(--sans); overflow-x: clip; }
 img { max-width: 100%; height: auto; display: block; }
-figure { margin: 0; }
-h1, h2, h3, dt { font-family: var(--serif); font-weight: 600; color: var(--azul); margin: 0; line-height: 1.05; letter-spacing: -0.015em; text-wrap: balance; }
-h2 { font-size: clamp(36px, 4.6vw, 56px); }
+figure, blockquote { margin: 0; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 300; color: var(--azul); margin: 0; line-height: 1.1; text-wrap: balance; }
+h2 { font-size: clamp(40px, 5vw, 62px); }
 p { margin: 0 0 1em; }
 a { color: var(--azul); }
 
@@ -17,24 +17,28 @@ section[tabindex="-1"]:focus { outline: none; }
 .pular { position: absolute; left: 16px; top: -60px; z-index: 100; background: var(--azul); color: #fff; padding: 10px 16px; text-decoration: none; }
 .pular:focus { top: 12px; }
 
-/* Rótulo pequeno acima dos títulos */
-.rotulo { font-size: 13px; font-weight: 600; color: var(--oliva-texto); margin-bottom: 16px; display: flex; align-items: center; gap: 12px; }
-.rotulo::before { content: ""; width: 36px; height: 1px; background: var(--fendi-escuro); }
-.rotulo-claro { color: var(--fendi); }
-.rotulo-centro { justify-content: center; }
-.rotulo-centro::after { content: ""; width: 36px; height: 1px; background: var(--fendi-escuro); }
+/* Rótulo pequeno em maiúsculas acima dos títulos (como na prévia da cliente) */
+.rotulo { font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: var(--oliva-texto); margin: 0 0 14px; }
+
+/* Fio fino da marca */
+.fio { display: block; width: 56px; height: 1px; background: var(--fendi-escuro); }
+.fio-vertical { width: 1px; height: 56px; margin: 0 auto; }
 
 /* Botões */
-.botao { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 50px; padding: 14px 30px; background: var(--azul); color: #fff; font-size: 15px; font-weight: 600; text-decoration: none; border: 1px solid var(--azul); border-radius: var(--raio); transition: background .2s, color .2s, border-color .2s; }
-.botao:hover { background: var(--azul-profundo); border-color: var(--azul-profundo); }
-.botao-claro { background: #fff; color: var(--azul-profundo); border-color: #fff; }
-.botao-claro:hover { background: var(--fendi); border-color: var(--fendi); color: var(--azul-profundo); }
+.botao { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 50px; padding: 14px 28px; font-size: 12.5px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; text-decoration: none; border: 1px solid transparent; transition: background .2s, color .2s, border-color .2s; }
+.botao-areia { background: var(--areia); color: #1f2a33; border-color: var(--areia); }
+.botao-areia:hover { background: var(--fendi); border-color: var(--fendi); }
+.botao-contorno { background: transparent; color: var(--azul); border-color: var(--azul); }
+.botao-contorno:hover { background: var(--azul); color: #fff; }
+.botao-branco { background: #fff; color: var(--azul-escuro); border-color: #fff; }
+.botao-branco:hover { background: var(--papel); }
+.botao svg { width: 18px; height: 18px; flex: none; }
 
-/* Marca-d'água: nome grande e discreto ao fundo das seções */
-.marca-dagua { position: absolute; left: 50%; bottom: -0.18em; transform: translateX(-50%); font-family: var(--serif); font-weight: 500; font-size: clamp(80px, 15vw, 230px); line-height: 1; white-space: nowrap; pointer-events: none; user-select: none; z-index: 0; }
+.link-claro { color: #fff; font-size: 12.5px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; text-decoration: none; padding: 12px 0; border-bottom: 1px solid var(--fendi-escuro); }
+.link-claro:hover { border-bottom-color: #fff; }
 
 @media (max-width: 520px) {
-  /* A MUDANÇA ESTÁ AQUI: Aplica 100% de largura, EXCETO para o botão do topo */
+  body { font-size: 16px; }
   .botao:not(.botao-topo) { width: 100%; }
 }
 

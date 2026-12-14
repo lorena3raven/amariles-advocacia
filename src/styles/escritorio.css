@@ -1,0 +1,19 @@
+/* O escritório: texto à esquerda, as quatro etapas em grade 2x2 à direita */
+.escritorio-in { max-width: var(--largura); margin: 0 auto; padding: clamp(72px, 9vw, 120px) var(--gutter); display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(40px, 7vw, 110px); align-items: start; }
+.escritorio-texto h2 { font-size: clamp(42px, 5.4vw, 66px); margin-bottom: 28px; }
+.escritorio-texto p:not(.rotulo) { color: var(--tinta-suave); max-width: 32em; }
+.rotulo-baixo { margin-top: 28px; }
+
+.etapas { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 44px clamp(28px, 4vw, 56px); }
+.etapas li { padding-top: 18px; border-top: 1px solid var(--fendi-escuro); }
+.etapa-num { display: block; font-family: var(--serif); font-weight: 300; font-size: 34px; line-height: 1; color: var(--fendi-escuro); margin-bottom: 14px; }
+.etapas h3 { font-size: 27px; font-weight: 400; margin-bottom: 8px; }
+.etapas p { margin: 0; font-size: 15px; color: var(--tinta-suave); }
+
+@media (max-width: 860px) {
+  .escritorio-in { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 520px) {
+  .etapas { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+}

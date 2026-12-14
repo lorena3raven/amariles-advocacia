@@ -1,106 +1,27 @@
-/* 1. Início: fundo com imagem e retrato sobreposto */
-.inicio { --base: calc(64px + 56px); position: relative; background: linear-gradient(var(--azul-profundo), var(--azul-profundo)) top / 100% calc(100% - var(--base)) no-repeat, var(--off); color: var(--claro); overflow: hidden; padding-bottom: 56px; }
-
-/* A imagem de fundo */
-.inicio-fundo { position: absolute; inset: 0 0 var(--base) 0; background-image: url('/images/fundo.jpg'); background-size: cover; background-position: center 15%; z-index: 0; }
-
-/* Degradê escuro para legibilidade */
-.inicio-fundo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(27, 42, 55, 0.95) 0%, rgba(27, 42, 55, 0.7) 50%, rgba(27, 42, 55, 0.2) 100%); }
-
-/* Ajuste na proporção das colunas: mais espaço para o texto */
-.inicio-palco { 
-  position: relative; 
-  z-index: 1; 
-  max-width: var(--largura); 
-  margin: 0 auto; 
-  padding: 0 var(--gutter); 
-  display: grid; 
-  grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); 
-  gap: clamp(24px, 4vw, 64px); 
-  align-items: end; 
-  min-height: min(calc(70svh - var(--topo)), 520px); 
-}
-
-.inicio-texto { position: relative; z-index: 2; align-self: center; padding: clamp(20px, 3vw, 40px) 0 clamp(50px, 7vw, 80px); }
-
-/* --- O NOME DELA EM DESTAQUE (Maior e em duas linhas) --- */
-.inicio .destaque-marca {
-  font-family: var(--serif); /* Quiche */
-  font-weight: 700;          /* Bold */
-  font-size: clamp(48px, 6.8vw, 88px); /* Tamanho máximo aumentado para 88px */
-  white-space: nowrap;       /* Impede a quebra em 3 linhas (respeita o <br>) */
-  line-height: 1.05;          
-  color: #fff;               
-  margin-bottom: 24px;
-}
-
-/* --- SUBTÍTULO: A ÁREA DE ATUAÇÃO --- */
-.inicio-apoio { 
-  font-family: var(--sans); /* Montserrat */
-  font-size: clamp(22px, 2.5vw, 32px); 
-  font-weight: 400;
-  color: var(--claro); 
-  margin: 0 0 16px; 
-  padding-top: 0; 
-  border-top: none; 
-}
-
-/* --- TEXTO DESCRITIVO --- */
-.inicio-descricao {
-  font-family: var(--sans);
-  font-size: clamp(16px, 1.6vw, 20px);
-  color: var(--claro-suave);
-  margin: 0 0 36px;
-}
-
-.inicio-acoes { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; }
-
-/* Aumentei o tamanho dos botões */
-.inicio-acoes .botao { font-size: 16px; padding: 16px 36px; }
-.inicio-acoes .link-claro { font-size: 16px; }
-
-.link-claro { color: #fff; font-weight: 500; text-decoration: underline; text-decoration-color: var(--fendi-escuro); text-underline-offset: 6px; padding: 10px 0; }
-.link-claro:hover { text-decoration-color: #fff; }
+/* Início: azul à esquerda com a logo branca grande; à direita, a foto sobre a arquitetura */
+.inicio { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); background: var(--azul-escuro); color: var(--claro); min-height: min(calc(100svh - var(--topo)), 820px); overflow: hidden; }
+.inicio-texto { position: relative; z-index: 1; align-self: center; padding: clamp(48px, 7vw, 96px) clamp(28px, 4vw, 64px) clamp(48px, 7vw, 96px) max(var(--gutter), calc((100vw - var(--largura)) / 2 + var(--gutter))); }
+.inicio-logo { width: min(100%, 400px); margin-bottom: 36px; }
+.inicio .fio { margin-bottom: 32px; }
+.inicio h1 { color: #fff; font-size: clamp(34px, 3.8vw, 50px); font-weight: 300; line-height: 1.15; max-width: 15em; }
+.inicio-apoio { margin: 22px 0 36px; font-size: 17px; color: var(--claro-suave); max-width: 32em; }
+.inicio-acoes { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 32px; }
+.inicio-selo { margin: 36px 0 0; font-size: 12px; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; color: var(--claro-suave); }
 .inicio :focus-visible { outline-color: #fff; }
 
-/* Retrato */
-.inicio-foto { position: relative; z-index: 1; align-self: end; justify-self: end; width: min(100%, 580px); margin-top: 20px; display: flex; justify-content: flex-end; }
-.inicio-foto img { position: relative; width: 100%; height: auto; object-fit: contain; max-height: 720px; }
+/* Metade direita: fundo de arquitetura com o recorte da Amariles apoiado na base */
+.inicio-foto { position: relative; min-height: 460px; background: var(--azul-escuro) url('/images/fundo.jpg') center 20% / cover no-repeat; display: flex; align-items: flex-end; justify-content: center; }
+.inicio-foto img { position: relative; width: auto; height: 94%; max-height: 760px; object-fit: contain; object-position: bottom; }
 
-/* Faixa de informações */
-.faixa { position: relative; z-index: 3; list-style: none; margin: -64px auto 0; padding: 0; width: min(calc(100% - 2 * var(--gutter)), var(--largura)); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); background: var(--branco); border-radius: var(--raio); box-shadow: var(--sombra); }
-.faixa li { padding: 26px 28px; border-left: 1px solid var(--fendi); display: grid; gap: 4px; align-content: start; }
-.faixa li:first-child { border-left: 0; }
-.faixa strong { font-family: var(--serif); font-size: 24px; font-weight: 600; color: var(--azul); line-height: 1.15; }
-.faixa span { font-size: 14px; color: var(--tinta-suave); line-height: 1.5; }
-
-.inicio::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: var(--base); background: var(--off); z-index: 0; }
-
-@media (max-width: 900px) {
-  .faixa { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .faixa li:nth-child(3) { border-left: 0; }
-  .faixa li:nth-child(n + 3) { border-top: 1px solid var(--fendi); }
-  
-  /* No tablet, a coluna fica mais estreita, então liberamos a quebra para não vazar */
-  .inicio-palco { grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); }
-  .inicio .destaque-marca { white-space: normal; } 
-}
-
-@media (max-width: 760px) {
-  .inicio-palco { grid-template-columns: minmax(0, 1fr); min-height: 0; gap: 0; align-items: center; }
-  .inicio-texto { padding: 64px 0 0; text-align: center; }
-  .inicio-acoes { justify-content: center; }
-  .inicio-apoio { margin: 0 auto 16px; padding-top: 0; }
-  .inicio-descricao { margin: 0 auto 30px; }
-  .inicio-fundo::after { background: linear-gradient(180deg, rgba(27, 42, 55, 0.95) 0%, rgba(27, 42, 55, 0.8) 60%, rgba(27, 42, 55, 0.4) 100%); }
-  .inicio-foto { justify-self: center; width: min(90%, 380px); margin-top: 20px; max-height: none; }
-  .faixa { margin-top: -40px; }
-  .inicio { --base: calc(40px + 56px); }
+@media (max-width: 860px) {
+  .inicio { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+  .inicio-texto { padding: 48px var(--gutter) 40px; }
+  .inicio-logo { width: min(80%, 300px); margin-bottom: 28px; }
+  .inicio-foto { min-height: 0; height: min(110vw, 560px); }
+  .inicio-foto img { height: 96%; }
 }
 
 @media (max-width: 520px) {
-  .faixa li { padding: 18px 16px; }
-  .faixa strong { font-size: 20px; }
-  .faixa span { font-size: 13px; }
   .inicio-acoes .link-claro { width: 100%; text-align: center; }
+  .inicio-selo { letter-spacing: .12em; line-height: 1.8; }
 }

@@ -1,121 +1,26 @@
-/* 6. Contato: Retângulo azul com 4 itens */
-.contato { position: relative; overflow: hidden; background: var(--off); border-top: 1px solid var(--fendi); }
-.contato-in { position: relative; z-index: 1; max-width: 960px; margin: 0 auto; padding: clamp(40px, 5vw, 60px) var(--gutter) clamp(140px, 16vw, 230px); text-align: center; }
-.contato-apoio { margin: 20px auto 48px; color: var(--tinta-suave); max-width: 32em; }
+/* Contato: fundo azul, imagem à esquerda, dados e botão do WhatsApp à direita */
+.contato { background: var(--azul-escuro); color: var(--claro); }
+.contato-in { max-width: var(--largura); margin: 0 auto; padding: clamp(72px, 9vw, 120px) var(--gutter); display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: clamp(40px, 6vw, 96px); align-items: center; }
+.contato h2 { color: #fff; margin-bottom: 32px; }
+.contato .rotulo { color: var(--fendi); }
+.contato :focus-visible { outline-color: #fff; }
 
-/* O Retângulo Azul */
-.contato-barra {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  background: var(--azul-profundo);
-  border-radius: var(--raio);
-  box-shadow: var(--sombra);
-  margin-bottom: 48px;
-  overflow: hidden;
-}
+.contato-foto { aspect-ratio: 4 / 5; overflow: hidden; }
+.contato-foto img { width: 100%; height: 100%; object-fit: cover; }
 
-/* Cada item dentro do retângulo */
-.contato-item {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  padding: 32px 16px;
-  text-decoration: none;
-  color: var(--claro);
-  border-right: 1px solid rgba(255, 255, 255, 0.1);
-  transition: background 0.3s ease;
-}
+.contato-lista { margin: 0 0 36px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 32px; border-top: 1px solid rgba(209, 209, 202, .35); }
+.contato-lista > div { padding: 20px 0; border-bottom: 1px solid rgba(209, 209, 202, .2); }
+.contato-largo { grid-column: 1 / -1; }
+.contato-lista dt { font-size: 12px; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; color: var(--fendi); margin-bottom: 6px; }
+.contato-lista dd { margin: 0; font-size: 17px; color: #fff; overflow-wrap: anywhere; }
+.contato-lista a { color: #fff; text-decoration: underline; text-decoration-color: var(--fendi-escuro); text-underline-offset: 5px; display: inline-block; padding: 4px 0; }
+.contato-lista a:hover { text-decoration-color: #fff; }
 
-.contato-item:last-child { border-right: none; }
-
-.contato-item:hover {
-  background: rgba(255, 255, 255, 0.05);
-}
-
-.contato-item svg {
-  color: var(--fendi);
-  margin-bottom: 12px;
-}
-
-.contato-item span {
-  font-family: var(--sans);
-  font-size: 11px;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  color: var(--fendi);
-  margin-bottom: 6px;
-}
-
-.contato-item strong {
-  font-family: var(--sans);
-  font-size: 14px;
-  font-weight: 500;
-  color: #fff;
-  line-height: 1.4;
-  text-align: center;
-  overflow-wrap: anywhere;
-}
-
-/* Marca d'água */
-.marca-dagua-contato { color: rgba(67, 100, 126, .07); }
-
-/* Responsividade */
-@media (max-width: 900px) {
-  .contato-barra {
-    grid-template-columns: repeat(2, 1fr);
-  }
-  .contato-item:nth-child(2) { border-right: none; }
-  .contato-item:nth-child(3), .contato-item:nth-child(4) { border-top: 1px solid rgba(255, 255, 255, 0.1); }
+@media (max-width: 860px) {
+  .contato-in { grid-template-columns: minmax(0, 1fr); }
+  .contato-foto { aspect-ratio: 16 / 11; }
 }
 
 @media (max-width: 520px) {
-  .contato-barra {
-    grid-template-columns: 1fr;
-  }
-  .contato-item {
-    padding: 24px 16px;
-    border-right: none;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-  }
-  .contato-item:last-child { border-bottom: none; }
-}
-
-/* Bloco de Endereço Centralizado */
-.contato-endereco {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  margin: -16px auto 48px; /* Puxa para perto da barra azul */
-  text-align: center;
-}
-
-/* Ícone maior e destacado */
-.contato-endereco svg {
-  color: var(--azul);
-  width: 32px;
-  height: 32px;
-  margin-bottom: 4px;
-}
-
-/* A palavra Localização */
-.contato-endereco span {
-  font-family: var(--sans);
-  font-size: 13px;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  color: var(--oliva-texto);
-}
-
-/* O texto do endereço */
-.contato-endereco p {
-  margin: 0;
-  font-family: var(--sans);
-  font-size: 15px;
-  line-height: 1.6;
-  color: var(--tinta-suave);
+  .contato-lista { grid-template-columns: minmax(0, 1fr); }
 }

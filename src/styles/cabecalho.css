@@ -1,24 +1,20 @@
-/* Cabeçalho: faixa branca fixa com logo, menu e botão de contato */
-.topo { position: sticky; top: 0; z-index: 50; background: var(--branco); border-bottom: 1px solid var(--fendi); transition: box-shadow .25s; }
-.topo.rolado { box-shadow: 0 10px 30px -18px rgba(27, 42, 55, .35); }
-.topo-in { max-width: var(--largura); height: var(--topo); margin: 0 auto; padding: 0 var(--gutter); display: flex; align-items: center; gap: 32px; }
-.marca { display: flex; align-items: center; text-decoration: none; margin-right: auto; }
-.marca-img { width: auto; height: 60px; }
-.marca-texto { display: none; font-family: var(--serif); font-size: 26px; font-weight: 600; color: var(--azul); line-height: 1; }
-.marca-texto small { display: block; font-family: var(--sans); font-size: 11px; font-weight: 500; letter-spacing: .32em; text-transform: uppercase; margin-top: 4px; }
-.sem-logo .marca-img { display: none; }
-.sem-logo .marca-texto { display: block; }
+/* Cabeçalho: off-white, logo colorida, menu e botão "Fale conosco" (como na prévia) */
+.topo { position: sticky; top: 0; z-index: 50; background: var(--papel); border-bottom: 1px solid var(--fendi); transition: box-shadow .25s; }
+.topo.rolado { box-shadow: 0 10px 30px -20px rgba(38, 49, 58, .45); }
+.topo-in { max-width: var(--largura); height: var(--topo); margin: 0 auto; padding: 0 var(--gutter); display: flex; align-items: center; gap: 36px; }
+.marca { margin-right: auto; display: flex; }
+.marca-img { height: 62px; width: auto; }
 
-.menu ul { list-style: none; margin: 0; padding: 0; display: flex; gap: clamp(14px, 2vw, 30px); }
-.menu a { display: block; padding: 10px 0; font-size: 14px; font-weight: 500; color: var(--azul-escuro); text-decoration: none; position: relative; }
+.menu ul { list-style: none; margin: 0; padding: 0; display: flex; gap: clamp(18px, 2.6vw, 40px); }
+.menu a { display: block; padding: 10px 0; font-size: 14px; font-weight: 500; color: var(--tinta-suave); text-decoration: none; letter-spacing: .02em; position: relative; }
 .menu a::after { content: ""; position: absolute; left: 0; right: 0; bottom: 4px; height: 1px; background: var(--fendi-escuro); transform: scaleX(0); transition: transform .2s; }
 .menu a:hover, .menu a[aria-current="true"] { color: var(--azul); }
 .menu a:hover::after, .menu a[aria-current="true"]::after { transform: scaleX(1); }
 
-.botao-topo { min-height: 44px; padding: 10px 22px; font-size: 14px; white-space: nowrap; }
+.botao-topo { min-height: 44px; padding: 10px 22px; font-size: 12px; white-space: nowrap; }
 
 /* Botão do menu (celular) */
-.menu-botao { display: none; align-items: center; gap: 10px; min-height: 44px; padding: 0 14px; background: none; border: 1px solid var(--fendi-escuro); border-radius: var(--raio); color: var(--azul); font: 500 14px var(--sans); cursor: pointer; }
+.menu-botao { display: none; align-items: center; gap: 10px; min-height: 44px; padding: 0 14px; background: none; border: 1px solid var(--fendi-escuro); color: var(--azul); font: 500 14px var(--sans); cursor: pointer; }
 .menu-icone, .menu-icone::before, .menu-icone::after { display: block; width: 18px; height: 1.5px; background: currentColor; position: relative; transition: transform .2s; }
 .menu-icone::before, .menu-icone::after { content: ""; position: absolute; left: 0; }
 .menu-icone::before { top: -6px; }
@@ -27,9 +23,9 @@
 .menu-botao[aria-expanded="true"] .menu-icone::before { transform: translateY(6px) rotate(45deg); }
 .menu-botao[aria-expanded="true"] .menu-icone::after { transform: translateY(-6px) rotate(-45deg); }
 
-@media (max-width: 1080px) {
+@media (max-width: 900px) {
   .menu-botao { display: inline-flex; }
-  .menu { position: absolute; left: 0; right: 0; top: 100%; background: var(--branco); border-bottom: 1px solid var(--fendi); box-shadow: 0 20px 30px -20px rgba(27, 42, 55, .35); display: none; }
+  .menu { position: absolute; left: 0; right: 0; top: 100%; background: var(--papel); border-bottom: 1px solid var(--fendi); box-shadow: 0 20px 30px -20px rgba(38, 49, 58, .4); display: none; }
   .menu.aberto { display: block; }
   .menu ul { flex-direction: column; gap: 0; padding: 8px var(--gutter) 20px; }
   .menu a { padding: 14px 0; font-size: 16px; border-bottom: 1px solid var(--fendi); }
@@ -38,41 +34,8 @@
 }
 
 @media (max-width: 640px) {
-  :root { --topo: 70px; }
-  
-  /* 1. LOGO: Diminuída para caber */
-  .marca-img { height: 38px; } 
-  
-  /* 2. CONTAINER: Alinha tudo e distribui o espaço */
-  .topo-in { 
-    gap: 12px; 
-    padding: 0 12px; 
-    justify-content: space-between; 
-  }
-  
-  /* 3. BOTÃO: Anula o width: 100% do base.css e deixa compacto */
-  .botao-topo { 
-    display: inline-flex;
-    width: auto; /* OBRIGATÓRIO: impede que ele ocupe a tela toda */
-    flex: 0 0 auto;
-    padding: 6px 10px; 
-    font-size: 11px; 
-    min-height: 32px; 
-    background: var(--azul);
-    color: #fff;
-    border: 1px solid var(--azul);
-    white-space: nowrap;
-    margin: 0;
-  }
-
-  .botao-topo:active { background: var(--azul-profundo); border-color: var(--azul-profundo); }
-  
-  /* 4. MENU: Garante que não seja esmagado */
-  .menu-botao { 
-    flex: 0 0 auto; 
-    padding: 0 10px; 
-    min-height: 36px;
-  }
-  
-  .menu-rotulo { display: none; }
+  :root { --topo: 72px; }
+  .topo-in { gap: 12px; }
+  .marca-img { height: 44px; }
+  .botao-topo { display: none; }
 }
