@@ -1,7 +1,7 @@
 /* A advogada: foto à esquerda, biografia à direita */
 .advogada { border-top: 1px solid var(--fendi); }
 .advogada-in { padding: clamp(72px, 7vw, 130px) var(--recuo); display: grid; grid-template-columns: minmax(0, .62fr) minmax(0, 1.38fr); gap: clamp(40px, 5.6vw, 110px); align-items: center; }
-.advogada-foto img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 10%; }
+.advogada-foto img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 40%; }
 
 .advogada-texto h2 { font-size: clamp(38px, 3.95vw, 76px); margin-bottom: clamp(12px, 1vw, 18px); }
 .cargo { font-size: clamp(12px, .8vw, 15px); font-weight: 600; letter-spacing: .25em; text-transform: uppercase; color: var(--oliva-texto); margin-bottom: clamp(28px, 2.4vw, 44px); }
