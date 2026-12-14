@@ -1,0 +1,11 @@
+/* Faixa da marca: foto da logo na parede de ripas.
+   Sem a foto (public/images/fachada-logo.jpg), o script adiciona .sem-foto
+   e aparece a logo branca sobre o fundo de arquitetura. */
+.faixa-marca { position: relative; height: clamp(280px, 40vw, 540px); background: var(--azul-escuro); overflow: hidden; }
+.faixa-foto { width: 100%; height: 100%; object-fit: cover; }
+.faixa-alternativa { display: none; }
+
+.faixa-marca.sem-foto { display: grid; place-items: center; background: url('/images/fundo.jpg') center 40% / cover no-repeat; }
+.faixa-marca.sem-foto::before { content: ""; position: absolute; inset: 0; background: rgba(40, 52, 62, .72); }
+.faixa-marca.sem-foto .faixa-foto { display: none; }
+.faixa-marca.sem-foto .faixa-alternativa { display: block; position: relative; width: min(64%, 460px); }

@@ -1,0 +1,14 @@
+/* A advogada: foto à esquerda, biografia à direita */
+.advogada { border-top: 1px solid var(--fendi); }
+.advogada-in { max-width: var(--largura); margin: 0 auto; padding: clamp(72px, 9vw, 120px) var(--gutter); display: grid; grid-template-columns: minmax(0, .7fr) minmax(0, 1.3fr); gap: clamp(40px, 6vw, 88px); align-items: center; }
+.advogada-foto img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 10%; }
+
+.advogada-texto h2 { margin-bottom: 10px; }
+.cargo { font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: var(--oliva-texto); margin-bottom: 28px; }
+.advogada-texto p:not(.rotulo):not(.cargo):not(.registro) { color: var(--tinta-suave); max-width: 40em; }
+.registro { margin: 28px 0 0; padding-top: 20px; border-top: 1px solid var(--fendi); font-size: 13.5px; color: var(--oliva-texto); }
+
+@media (max-width: 860px) {
+  .advogada-in { grid-template-columns: minmax(0, 1fr); }
+  .advogada-foto { width: min(88%, 420px); }
+}

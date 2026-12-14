@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Amariles Valente Advocacia</title>
-  <meta name="description" content="Amariles Valente Advocacia: Direito de Família e Sucessões e consultoria jurídica em São Paulo.">
+  <meta name="description" content="Amariles Valente Advocacia: Direito de Família e Sucessões e Direito Civil. Consultoria jurídica a famílias em todo o Brasil.">
 
-  <!-- Evita a tela branca ao carregar: fundo escuro e página oculta até o CSS chegar -->
+  <!-- Evita a tela branca ao carregar: fundo da página e conteúdo oculto até o CSS chegar -->
   <style>
-    html { background: #24384a; }
+    html { background: #f4f2ec; }
     html.carregando body { visibility: hidden; }
   </style>
   <script>
@@ -17,57 +17,49 @@
   </script>
 
   <link rel="icon" type="image/png" href="/images/favicon.png">
-  
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-  @media (max-width: 767px) {
-    #consultoria .cartao-foto {
-      height: auto;
-      min-height: 0;
-      max-height: none;
-      aspect-ratio: auto;
-    }
-
-    #consultoria .cartao-foto img {
-      display: block;
-      position: static;
-      width: 100%;
-      height: auto;
-      max-height: none;
-      aspect-ratio: auto;
-      object-fit: contain;
-    }
-  }
-</style>
 </head>
 <body>
 
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
+<!-- Ícones das áreas de atuação (desenhados uma vez e reutilizados nos cartões) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-divorcio" viewBox="0 0 32 32"><circle cx="10" cy="9" r="3.5"/><circle cx="22" cy="9" r="3.5"/><path d="M4 26c0-4.4 2.7-8 6-8s6 3.6 6 8M16 26c0-4.4 2.7-8 6-8s6 3.6 6 8"/></symbol>
+    <symbol id="i-uniao" viewBox="0 0 32 32"><path d="M16 27S4 19.5 4 11.5A6 6 0 0 1 16 9a6 6 0 0 1 12 2.5C28 19.5 16 27 16 27Z"/></symbol>
+    <symbol id="i-partilha" viewBox="0 0 32 32"><circle cx="16" cy="16" r="11"/><path d="M16 5v11l8 7.5M16 16 6 21"/></symbol>
+    <symbol id="i-guarda" viewBox="0 0 32 32"><path d="M4 15 16 5l12 10M7 13v14h18V13"/><circle cx="16" cy="17" r="2.5"/><path d="M12 25c0-2.2 1.8-4 4-4s4 1.8 4 4"/></symbol>
+    <symbol id="i-alimentos" viewBox="0 0 32 32"><path d="M3 21h5l6 3h7a2 2 0 0 0 0-4h-6"/><path d="M8 21v-5h4l5 2h3M3 15v10"/><circle cx="21" cy="9" r="4"/></symbol>
+    <symbol id="i-paternidade" viewBox="0 0 32 32"><circle cx="11" cy="9" r="4"/><path d="M3 27c0-4.8 3.6-8.5 8-8.5 2.3 0 4.3.9 5.8 2.5"/><circle cx="23" cy="17" r="3"/><path d="M18 27c0-2.8 2.2-5 5-5s5 2.2 5 5"/></symbol>
+    <symbol id="i-inventario" viewBox="0 0 32 32"><path d="M8 4h11l6 6v18H8Z"/><path d="M19 4v6h6M12 16h9M12 20h9M12 24h6"/></symbol>
+    <symbol id="i-planejamento" viewBox="0 0 32 32"><path d="M16 28V15"/><path d="M16 15c0-5 3.5-8.5 9-8.5 0 5.5-3.5 8.5-9 8.5ZM16 19c0-4-2.8-7-7-7 0 4.2 2.8 7 7 7Z"/><path d="M10 28h12"/></symbol>
+    <symbol id="i-testamento" viewBox="0 0 32 32"><path d="M7 4h12l6 6v8M7 4v24h10"/><path d="M11 12h8M11 16h6"/><path d="m27 19-7 7-3 1 1-3 7-7Z"/></symbol>
+    <symbol id="i-sociedade" viewBox="0 0 32 32"><rect x="4" y="10" width="24" height="16" rx="2"/><path d="M12 10V7a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v3M4 17h24"/></symbol>
+    <symbol id="i-alugueis" viewBox="0 0 32 32"><path d="M4 15 16 5l12 10M7 13v14h18V13"/><path d="M13 27v-7h6v7"/></symbol>
+  </defs>
+</svg>
+
 <!-- ============ CABEÇALHO ============ -->
 <header class="topo" id="topo">
   <div class="topo-in">
     <a class="marca" href="#inicio" aria-label="Amariles Valente Advocacia, voltar ao início">
-      <img class="marca-img"
-           src="images/Logotipo_Oficial_AV_JPG.jpg"
-           alt="Amariles Valente Advocacia" width="640" height="347">
-      <span class="marca-texto" aria-hidden="true">Amariles Valente <small>Advocacia</small></span>
+      <img class="marca-img" src="images/Logotipo_Oficial_AV_PNG.png" alt="Amariles Valente Advocacia" width="640" height="347">
     </a>
 
     <nav class="menu" id="menu" aria-label="Navegação principal">
       <ul>
-        <li><a href="#inicio">Início</a></li>
-        <li><a href="#sobre">Sobre</a></li>
-        <li><a href="#familia">Família</a></li>
-        <li><a href="#sucessoes">Sucessões</a></li>
-        <li><a href="#consultoria">Consultoria</a></li>
+        <li><a href="#atuacao">Atuação</a></li>
+        <li><a href="#escritorio">O escritório</a></li>
+        <li><a href="#advogada">A advogada</a></li>
         <li><a href="#contato">Contato</a></li>
       </ul>
     </nav>
 
-   <a class="botao botao-topo" href="https://www.instagram.com/amarilesvalente_adv/" target="_blank" rel="noopener">Entre em contato</a>
+    <a class="botao botao-contorno botao-topo" href="#contato">Fale conosco</a>
 
     <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu">
       <span class="menu-icone" aria-hidden="true"></span>
@@ -78,242 +70,178 @@
 
 <main id="conteudo">
 
-  <!-- ============ 1. INÍCIO ============ -->
+  <!-- ============ INÍCIO ============ -->
   <section class="inicio" id="inicio" aria-labelledby="inicio-titulo">
-    <div class="inicio-fundo"></div>
-    
-    <div class="inicio-palco">
-      <div class="inicio-texto">
-        <h1 class="destaque-marca" id="inicio-titulo">Amariles Valente<br>Advocacia</h1>
-        <p class="inicio-apoio">Direito de Família e Sucessões</p>
-        <p class="inicio-descricao">Advocacia e consultoria jurídica em São Paulo</p>
-        
-        <div class="inicio-acoes">
-          <a class="botao" style="background: #8c8e7a; border-color: #8c8e7a; color: #fff;" href="#familia">Áreas de atuação</a>
-          <a class="link-claro" href="#sobre">Sobre a advogada</a>
-        </div>
+    <div class="inicio-texto">
+      <img class="inicio-logo" src="images/Logotipo_Oficial_AV_BRANCO.png" alt="" width="640" height="347">
+      <span class="fio" aria-hidden="true"></span>
+      <h1 id="inicio-titulo">Questões de família pedem discrição, estratégia e presença.</h1>
+      <p class="inicio-apoio">Consultoria jurídica a famílias em todo o Brasil, com o cuidado que exigem as decisões sobre relações, filhos e patrimônio.</p>
+      <div class="inicio-acoes">
+        <a class="botao botao-areia" href="#contato">Fale conosco</a>
+        <a class="link-claro" href="#atuacao">Áreas de atuação</a>
       </div>
-
-      <figure class="inicio-foto">
-        <img src="images/foto-capa.png" alt="Amariles Valente Chaves, advogada" width="800" height="1200" fetchpriority="high">
-      </figure>
+      <p class="inicio-selo">Mais de 30 anos de história no Direito <span aria-hidden="true">·</span> OAB/SP 187.648</p>
     </div>
 
-    <ul class="faixa">
-      <li><strong>1999</strong><span>Formada em Direito</span></li>
-      <li><strong>OAB/SP</strong><span>Integrante da Comissão de Direito de Família</span></li>
-      <li><strong>Família e Sucessões</strong><span>Áreas de atuação</span></li>
-      <li><strong>São Paulo, SP</strong><span>Atendimento e consultoria</span></li>
-    </ul>
+    <!-- Foto: recorte da Amariles (foto-capa.png) sobre o fundo de arquitetura (fundo.jpg) -->
+    <figure class="inicio-foto">
+      <img src="images/foto-capa.png" alt="Amariles Valente Chaves, advogada" width="1024" height="1536" fetchpriority="high">
+    </figure>
   </section>
 
-  <!-- ============ 2. SOBRE AMARILES ============ -->
-  <section class="sobre" id="sobre" aria-labelledby="sobre-titulo">
-    <div class="sobre-in">
-      <figure class="sobre-foto">
-        <svg class="sobre-raios" viewBox="0 0 600 600" aria-hidden="true" focusable="false"></svg>
-        <div class="oval">
-          <img src="images/amariles-sobre.png" alt="Amariles Valente Chaves sorrindo" width="800" height="960" loading="lazy">
+  <!-- ============ CITAÇÃO ============ -->
+  <section class="citacao" aria-label="Princípio do escritório">
+    <span class="fio fio-vertical" aria-hidden="true"></span>
+    <blockquote>
+      <p>Antes de qualquer processo, uma estratégia.<br>Antes da estratégia, escuta.</p>
+      <footer>Amariles Valente Chaves</footer>
+    </blockquote>
+  </section>
+
+  <!-- ============ ATUAÇÃO ============ -->
+  <section class="atuacao" id="atuacao" aria-labelledby="atuacao-titulo">
+    <div class="atuacao-in">
+      <div class="atuacao-cab">
+        <div>
+          <p class="rotulo">Atuação</p>
+          <h2 id="atuacao-titulo">Família e Sucessões</h2>
         </div>
-      </figure>
-
-      <div class="sobre-texto">
-        <p class="rotulo">Sobre Amariles</p>
-        <h2 id="sobre-titulo">Amariles Valente Chaves</h2>
-        <p>Amariles Valente Chaves é advogada formada em Direito em 1999 e integra a Comissão de Direito de Família da OAB/SP. Sua trajetória foi construída na advocacia cível, atuando em outros escritórios, onde se aproximou das questões familiares e patrimoniais que hoje concentram seu trabalho.</p>
-        <p>Com essa base, iniciou seu próprio escritório em São Paulo, dedicado ao Direito de Família e Sucessões e à consultoria jurídica. O atendimento valoriza a escuta atenta, a linguagem clara e o cuidado com cada etapa, respeitando a realidade de cada família.</p>
-        <a class="botao" href="#consultoria">Como funciona a consultoria</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ 3. DIREITO DE FAMÍLIA ============ -->
-  <section class="familia" id="familia" aria-labelledby="familia-titulo">
-    <div class="painel">
-      <div class="familia-cab">
-        <p class="rotulo">Área de atuação</p>
-        <h2 id="familia-titulo">Direito de Família</h2>
-        <p>Atuação em questões jurídicas das relações familiares, com orientação sobre direitos e deveres e acompanhamento de procedimentos judiciais e extrajudiciais.</p>
-        <p class="nota">Alguns exemplos de temas da área.</p>
+        <p>Uma atuação concentrada, para acompanhar cada família de perto, do primeiro atendimento ao encerramento do caso.</p>
       </div>
 
-      <ul class="lista-familia">
-        <li>
-          <h3>Casamento e união estável</h3>
-          <p>Regime de bens, pacto antenupcial e reconhecimento ou dissolução de união estável.</p>
-        </li>
-        <li>
-          <h3>Divórcio</h3>
-          <p>Divórcio consensual ou litigioso, judicial ou extrajudicial, e as questões patrimoniais relacionadas.</p>
-        </li>
-        <li>
-          <h3>Guarda</h3>
-          <p>Definição de guarda compartilhada ou unilateral, com atenção ao interesse dos filhos.</p>
-        </li>
-        <li>
-          <h3>Convivência</h3>
-          <p>Regulamentação do convívio entre pais e filhos, incluindo rotina, férias e datas especiais.</p>
-        </li>
-        <li>
-          <h3>Alimentos</h3>
-          <p>Fixação, revisão e cobrança de pensão alimentícia.</p>
-        </li>
+      <!-- CARTÕES EDITÁVEIS: cada <li> é uma área. Para trocar o ícone, mude o "#i-..." do <use>
+           por um dos ícones definidos no topo do <body>. -->
+      <ul class="cartoes">
+        <li><svg class="icone" aria-hidden="true"><use href="#i-divorcio"/></svg><h3>Divórcio</h3><p>Consensual ou litigioso, judicial ou em cartório.</p></li>
+        <li><svg class="icone" aria-hidden="true"><use href="#i-uniao"/></svg><h3>União estável</h3><p>Reconhecimento e dissolução, consensual ou litigiosa.</p></li>
+        <li><svg class="icone" aria-hidden="true"><use href="#i-partilha"/></svg><h3>Partilha de bens</h3><p>Levantamento, avaliação e divisão do patrimônio do casal.</p></li>
+        <li><svg class="icone" aria-hidden="true"><use href="#i-guarda"/></svg><h3>Guarda e convivência</h3><p>Guarda compartilhada ou unilateral e rotina de convívio com os filhos.</p></li>
+        <li><svg class="icone" aria-hidden="true"><use href="#i-alimentos"/></svg><h3>Alimentos</h3><p>Fixação, revisão, exoneração e cobrança.</p></li>
+        <li><svg class="icone" aria-hidden="true"><use href="#i-paternidade"/></svg><h3>Investigação de paternidade</h3><p>Reconhecimento ou negativa de paternidade, com efeitos sobre nome, alimentos e herança.</p></li>
+        <li><svg class="icone" aria-hidden="true"><use href="#i-inventario"/></svg><h3>Inventário</h3><p>Judicial ou em cartório, do levantamento de bens à partilha.</p></li>
+        <li><svg class="icone" aria-hidden="true"><use href="#i-planejamento"/></svg><h3>Planejamento sucessório</h3><p>Doações, holding familiar e organização do patrimônio em vida.</p></li>
+        <li><svg class="icone" aria-hidden="true"><use href="#i-testamento"/></svg><h3>Testamento</h3><p>Elaboração e cumprimento, com segurança para quem fica.</p></li>
+        <li><svg class="icone" aria-hidden="true"><use href="#i-sociedade"/></svg><h3>Dissolução de sociedade</h3><p>Saída de sócio e apuração de haveres, inclusive quando a empresa integra a partilha do casal.</p></li>
+        <li><svg class="icone" aria-hidden="true"><use href="#i-alugueis"/></svg><h3>Arbitramento de aluguéis</h3><p>Cobrança pelo uso exclusivo de imóvel comum por um dos ex-cônjuges ou herdeiros.</p></li>
       </ul>
-    </div>
-  </section>
 
-  <!-- ============ 4. DIREITO DAS SUCESSÕES ============ -->
-  <section class="sucessoes" id="sucessoes" aria-labelledby="sucessoes-titulo">
-    <div class="sucessoes-in">
-      <div class="sucessoes-cab">
-        <p class="rotulo rotulo-claro">Área de atuação</p>
-        <h2 id="sucessoes-titulo">Direito das Sucessões</h2>
-        <p>Atuação em questões de transmissão patrimonial e sucessão familiar, da organização prévia do patrimônio à regularização dos bens após o falecimento. Exemplos de temas da área:</p>
-      </div>
-
-      <dl class="temas-sucessoes">
-        <div class="tema">
-          <dt>Inventário</dt>
-          <dd>Inventário judicial ou extrajudicial, com levantamento de bens, herdeiros e documentos.</dd>
+      <div class="civil">
+        <div class="atuacao-cab">
+          <div>
+            <p class="rotulo">Também</p>
+            <h2>Direito Civil</h2>
+          </div>
+          <p>Atuação cível concentrada em três frentes, com o mesmo cuidado dedicado às famílias.</p>
         </div>
-        <div class="tema">
-          <dt>Partilha</dt>
-          <dd>Divisão dos bens entre herdeiros, conforme a lei ou o acordo entre as partes.</dd>
-        </div>
-        <div class="tema">
-          <dt>Testamentos</dt>
-          <dd>Orientação sobre as formas de testamento, sua elaboração e seu cumprimento.</dd>
-        </div>
-        <div class="tema">
-          <dt>Planejamento sucessório</dt>
-          <dd>Organização antecipada da transmissão do patrimônio familiar, com análise dos instrumentos jurídicos cabíveis.</dd>
-        </div>
-      </dl>
-    </div>
-    <span class="marca-dagua marca-dagua-sucessoes" aria-hidden="true">Sucessões</span>
-  </section>
-
-  <!-- ============ 5. CONSULTORIA JURÍDICA ============ -->
-  <section class="consultoria" id="consultoria" aria-labelledby="consultoria-titulo">
-    <div class="cartao">
-      <div class="cartao-texto">
-        <p class="selo">Atendimento</p>
-        <h2 id="consultoria-titulo">Consultoria jurídica</h2>
-        <p class="consultoria-lead">Um atendimento para compreender uma questão de Família ou Sucessões, analisar o contexto e os documentos pertinentes e esclarecer os caminhos jurídicos aplicáveis.</p>
-        <ol class="etapas">
-          <li><span>Compreender</span> a questão apresentada</li>
-          <li><span>Analisar</span> o contexto e os documentos</li>
-          <li><span>Esclarecer</span> os caminhos jurídicos</li>
+        <ol class="civil-lista">
+          <li><h3>Planos de saúde</h3><p>Negativas de cobertura e reembolso de despesas médicas, com pedidos de urgência quando o caso exige.</p></li>
+          <li><h3>Responsabilidade civil</h3><p>Indenizações por danos materiais e morais.</p></li>
+          <li><h3>Contratos</h3><p>Elaboração, revisão e disputas contratuais.</p></li>
         </ol>
-        <a class="botao" href="#contato">Informações de contato <span aria-hidden="true">→</span></a>
       </div>
-      <figure class="cartao-foto">
-        <img src="images/amariles-consultoria.jpg" alt="Amariles Valente Chaves sentada, sorrindo" width="900" height="1350" loading="lazy">
-      </figure>
     </div>
   </section>
 
-    <!-- ============ 6. CONTATO ============ -->
+  <!-- ============ FAIXA DA MARCA ============ -->
+  <!-- Foto da logo aplicada na parede de ripas: salve como public/images/fachada-logo.jpg.
+       Enquanto ela não existir, aparece a logo branca sobre o fundo de arquitetura. -->
+  <figure class="faixa-marca">
+    <img class="faixa-foto" src="images/fachada-logo.jpg" alt="Logo da Amariles Valente Advocacia aplicada na parede do escritório" loading="lazy">
+    <img class="faixa-alternativa" src="images/Logotipo_Oficial_AV_BRANCO.png" alt="" width="640" height="347" loading="lazy">
+  </figure>
+
+  <!-- ============ O ESCRITÓRIO ============ -->
+  <section class="escritorio" id="escritorio" aria-labelledby="escritorio-titulo">
+    <div class="escritorio-in">
+      <div class="escritorio-texto">
+        <p class="rotulo">O escritório</p>
+        <h2 id="escritorio-titulo">Amariles Valente Advocacia</h2>
+        <p>Fundada por Amariles Valente Chaves, a Amariles Valente Advocacia dedica-se ao Direito de Família e Sucessões e ao Direito Civil. Cada caso recebe atenção pessoal e uma estratégia construída sob medida, com a discrição que as questões de família exigem.</p>
+        <p class="rotulo rotulo-baixo">Como trabalhamos</p>
+      </div>
+
+      <ol class="etapas">
+        <li><span class="etapa-num">01</span><h3>Diagnóstico</h3><p>Escutamos o cliente e analisamos a situação, os documentos e o que está em jogo.</p></li>
+        <li><span class="etapa-num">02</span><h3>Estratégia</h3><p>Definimos o caminho mais adequado — acordo, via extrajudicial ou processo —, com riscos e prazos claros.</p></li>
+        <li><span class="etapa-num">03</span><h3>Condução</h3><p>Acompanhamento pessoal em cada etapa, com informação precisa sobre o andamento do caso.</p></li>
+        <li><span class="etapa-num">04</span><h3>Desfecho</h3><p>Formalização do acordo ou cumprimento da decisão, com orientação para os passos seguintes.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ A ADVOGADA ============ -->
+  <section class="advogada" id="advogada" aria-labelledby="advogada-titulo">
+    <div class="advogada-in">
+      <figure class="advogada-foto">
+        <img src="images/amariles-advogada.jpg" alt="Amariles Valente Chaves de braços cruzados" width="900" height="1088" loading="lazy">
+      </figure>
+      <div class="advogada-texto">
+        <p class="rotulo">A advogada</p>
+        <h2 id="advogada-titulo">Amariles Valente Chaves</h2>
+        <p class="cargo">Advogada e parecerista</p>
+        <p>Fundadora da Amariles Valente Advocacia, é especialista em Direito Civil e Processual Civil pela PUC e pós-graduada em Direito de Família e Sucessões pela Escola Paulista de Direito.</p>
+        <p>Acredita que, nas questões de família, o melhor caminho costuma ser construído, e não imposto. Por isso, prioriza as soluções consensuais — a negociação, a mediação e os acordos, judiciais ou em cartório —, que preservam vínculos, reduzem desgastes e devolvem às partes o controle sobre as próprias decisões. Quando o litígio é inevitável, conduz o processo com firmeza e com o domínio técnico de quem é especialista em processo civil.</p>
+        <p>São mais de 30 anos de história no Direito. Formada em 1999, construiu sólida trajetória na advocacia cível antes de fundar o próprio escritório. Integra a Comissão de Direito de Família da OAB/SP.</p>
+        <p class="registro">OAB/SP 187.648 · Amariles Valente Chaves Sociedade Individual de Advocacia</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTATO ============ -->
   <section class="contato" id="contato" aria-labelledby="contato-titulo">
     <div class="contato-in">
-      <p class="rotulo rotulo-centro">Contato</p>
-      <h2 id="contato-titulo">Fale com o escritório</h2>
-      <p class="contato-apoio">Atendimento em São Paulo. Acompanhe e envie sua mensagem pelos canais oficiais.</p>
+      <figure class="contato-foto">
+        <img src="images/amariles-consultoria.jpg" alt="Logo da Amariles Valente Advocacia na parede do escritório e cartão de visita" width="1024" height="1536" loading="lazy">
+      </figure>
 
-      <!-- O Retângulo Azul com os 4 contatos -->
-      <div class="contato-barra">
-        
-        <a href="tel:+551144201958" class="contato-item">
-          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-          <span>Telefone</span>
-          <strong>+55 (11) 4420-1958</strong>
+      <div class="contato-texto">
+        <p class="rotulo">Contato</p>
+        <h2 id="contato-titulo">Fale com o escritório</h2>
+        <dl class="contato-lista">
+          <div>
+            <dt>WhatsApp</dt>
+            <dd><a href="https://wa.me/5511911775656" target="_blank" rel="noopener">(11) 91177-5656</a></dd>
+          </div>
+          <div>
+            <dt>Instagram</dt>
+            <dd><a href="https://www.instagram.com/amarilesvalente_adv/" target="_blank" rel="noopener">@amarilesvalente_adv</a></dd>
+          </div>
+          <div class="contato-largo">
+            <dt>E-mail</dt>
+            <dd><a href="mailto:advocacia@amarilesvalente.adv.br">advocacia@amarilesvalente.adv.br</a></dd>
+          </div>
+          <div class="contato-largo">
+            <dt>Atendimento</dt>
+            <dd>Online, para clientes em todo o Brasil</dd>
+          </div>
+        </dl>
+        <a class="botao botao-branco" href="https://wa.me/5511911775656" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          Conversar pelo WhatsApp
         </a>
-
-        <a href="https://wa.me/5511911775656" target="_blank" rel="noopener" class="contato-item">
-          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
-          <span>WhatsApp</span>
-          <strong>+55 (11) 91177-5656</strong>
-        </a>
-
-       <a href="mailto:advocacia@amarilesvalente.adv.br" class="contato-item">
-          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-          <span>E-mail</span>
-          <strong>advocacia@amarilesvalente.adv.br</strong>
-       </a>
-
-        <a href="https://www.instagram.com/amarilesvalente_adv/" target="_blank" rel="noopener" class="contato-item">
-          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
-          <span>Instagram</span>
-          <strong>@amarilesvalente_adv</strong>
-        </a>
-
       </div>
-
-      <!-- Bloco de Endereço Centralizado -->
-      <div class="contato-endereco">
-        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-        <span>Localização</span>
-        <p>Rua Domingos de Morais, nº 2.187, cj. 410, Torre Paris<br>Vila Mariana – São Paulo/SP – CEP 04035-000</p>
-      </div>
-
-      <a class="botao botao-contato" href="https://wa.me/5511911775656" target="_blank" rel="noopener">
-        Entre em contato
-      </a>
     </div>
-    <span class="marca-dagua marca-dagua-contato" aria-hidden="true">Amariles Valente</span>
   </section>
-  
+
+</main>
+
 <!-- ============ RODAPÉ ============ -->
 <footer class="rodape">
   <div class="rodape-in">
-    
-    <!-- Lado Esquerdo: Logo e Área -->
     <div class="rodape-esq">
       <img class="rodape-logo" src="images/Logotipo_Oficial_AV_BRANCO.png" alt="Amariles Valente Advocacia" width="640" height="347" loading="lazy">
-      <p class="rodape-texto">Advocacia<br>Direito de Família e Sucessões</p>
+      <address>
+        Amariles Valente Chaves · OAB/SP 187.648<br>
+        Rua Domingos de Morais, 2.187, cj. 410 · Vila Mariana · São Paulo/SP
+      </address>
     </div>
-
-    <!-- Lado Direito: Contatos e Endereço -->
     <div class="rodape-dir">
-      
-      <!-- Linha 1: Telefones -->
-      <div class="rodape-linha">
-        <a href="tel:+551138770505" class="rodape-item">
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-          <span>+55 (11) 3877-0505</span>
-        </a>
-        <span class="separador">|</span>
-        <a href="https://wa.me/5511960195687" target="_blank" rel="noopener" class="rodape-item whatsapp-link">
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
-          <span>+55 11 96019-5687</span>
-        </a>
-      </div>
-      
-      <!-- Linha 2: E-mail -->
-      <a href="mailto:advocacia@amarilesvalente.adv.br" class="rodape-item">
-        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-        <span>advocacia@amarilesvalente.adv.br</span>
-      </a>
-      
-      <!-- Linha 3: Endereço -->
-      <div class="rodape-item">
-        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top: 4px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-        <span>Rua Domingos de Morais, nº 2.187, cj. 410, Torre Paris<br>Vila Mariana – São Paulo/SP – CEP 04035-000</span>
-      </div>
-
-      <!-- Linha 4: Instagram -->
-      <a href="https://www.instagram.com/amarilesvalente_adv/" target="_blank" rel="noopener" class="rodape-item">
-        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
-        <span>@amarilesvalente_adv</span>
-      </a>
-
+      <a href="https://www.instagram.com/amarilesvalente_adv/" target="_blank" rel="noopener">@amarilesvalente_adv</a>
+      <p><span class="ano"></span> Amariles Valente Chaves Sociedade Individual de Advocacia. Todos os direitos reservados.</p>
     </div>
-
   </div>
-
-  <!-- Base do Rodapé (Direitos e Créditos) -->
   <div class="rodape-base">
-    <p class="rodape-nota"><span class="ano"></span> - Todos os direitos reservados.</p>
     <p class="rodape-creditos">Desenvolvido por
       <a href="https://www.instagram.com/design.lorena/" target="_blank" rel="noopener">Lorena Ravena</a> e
       <a href="https://github.com/paulamelo2404" target="_blank" rel="noopener">Paula Melo</a>

@@ -2,17 +2,17 @@
 
 // [seletor, efeito, intervalo entre itens do mesmo grupo em segundos]
 const GRUPOS = [
-  [".faixa li", "subir", 0.08],
-  [".sobre-foto", "esquerda", 0],
-  [".sobre-texto > *", "subir", 0.1],
-  [".familia-cab > *", "subir", 0.1],
-  [".lista-familia li", "subir", 0.08],
-  [".sucessoes-cab > *", "subir", 0.1],
-  [".temas-sucessoes .tema", "subir", 0.1],
-  [".marca-dagua", "fade", 0],
-  [".cartao-texto > *", "subir", 0.08],
-  [".cartao-foto", "direita", 0.1],
-  [".contato-in > *", "subir", 0.08],
+  [".citacao blockquote", "fade", 0],
+  [".atuacao-cab > *", "subir", 0.1],
+  [".cartoes li", "subir", 0.05],
+  [".civil-lista li", "subir", 0.1],
+  [".faixa-marca", "fade", 0],
+  [".escritorio-texto > *", "subir", 0.08],
+  [".etapas li", "subir", 0.1],
+  [".advogada-foto", "esquerda", 0],
+  [".advogada-texto > *", "subir", 0.06],
+  [".contato-foto", "esquerda", 0],
+  [".contato-texto > *", "subir", 0.08],
   [".rodape-in > *", "fade", 0.1],
 ];
 
