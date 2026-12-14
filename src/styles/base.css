@@ -5,7 +5,7 @@ body { margin: 0; background: var(--papel); color: var(--tinta); font: 400 16.5p
 img { max-width: 100%; height: auto; display: block; }
 figure, blockquote { margin: 0; }
 h1, h2, h3 { font-family: var(--serif); font-weight: 300; color: var(--azul); margin: 0; line-height: 1.1; text-wrap: balance; }
-h2 { font-size: clamp(40px, 5vw, 62px); }
+h2 { font-size: clamp(38px, 4vw, 76px); }
 p { margin: 0 0 1em; }
 a { color: var(--azul); }
 
@@ -18,7 +18,7 @@ section[tabindex="-1"]:focus { outline: none; }
 .pular:focus { top: 12px; }
 
 /* Rótulo pequeno em maiúsculas acima dos títulos (como na prévia da cliente) */
-.rotulo { font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: var(--oliva-texto); margin: 0 0 14px; }
+.rotulo { font-size: clamp(12px, .76vw, 14.5px); font-weight: 600; letter-spacing: .3em; text-transform: uppercase; color: var(--oliva-texto); margin: 0 0 14px; }
 
 /* Fio fino da marca */
 .fio { display: block; width: 56px; height: 1px; background: var(--fendi-escuro); }

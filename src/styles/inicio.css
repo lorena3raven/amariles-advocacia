@@ -1,24 +1,53 @@
-/* Início: azul à esquerda com a logo branca grande; à direita, a foto sobre a arquitetura */
-.inicio { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); background: var(--azul-escuro); color: var(--claro); min-height: min(calc(100svh - var(--topo)), 820px); overflow: hidden; }
-.inicio-texto { position: relative; z-index: 1; align-self: center; padding: clamp(48px, 7vw, 96px) clamp(28px, 4vw, 64px) clamp(48px, 7vw, 96px) max(var(--gutter), calc((100vw - var(--largura)) / 2 + var(--gutter))); }
-.inicio-logo { width: min(100%, 400px); margin-bottom: 36px; }
-.inicio .fio { margin-bottom: 32px; }
-.inicio h1 { color: #fff; font-size: clamp(34px, 3.8vw, 50px); font-weight: 300; line-height: 1.15; max-width: 15em; }
-.inicio-apoio { margin: 22px 0 36px; font-size: 17px; color: var(--claro-suave); max-width: 32em; }
-.inicio-acoes { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 32px; }
-.inicio-selo { margin: 36px 0 0; font-size: 12px; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; color: var(--claro-suave); }
+/* Início: texto à esquerda sobre o azul; foto na metade direita com degradê na beirada.
+   Medidas tiradas da referência da cliente (tela de ~1840px) e convertidas em vw. */
+.inicio { position: relative; display: flex; align-items: center; background: var(--azul-escuro); color: var(--claro); overflow: hidden; isolation: isolate; }
+
+.inicio-texto { position: relative; z-index: 2; width: 54%; padding: clamp(56px, 6.4vw, 130px) 0 clamp(56px, 6.4vw, 130px) var(--recuo); }
+.inicio-logo { width: clamp(260px, 34vw, 680px); }
+.inicio .fio { width: 90px; margin: clamp(28px, 2.4vw, 46px) 0 clamp(36px, 3vw, 56px); }
+
+/* Título em três linhas, como na referência: as quebras ficam no HTML (<br class="quebra">) */
+.inicio h1 { color: #fff; font-size: clamp(32px, 2.75vw, 56px); font-weight: 300; line-height: 1.2; text-wrap: wrap; }
+.inicio-apoio { margin: clamp(28px, 2.6vw, 50px) 0 clamp(32px, 2.7vw, 52px); font-size: clamp(15px, 1.13vw, 22px); line-height: 1.8; color: var(--claro-suave); }
+
+.inicio-acoes { display: flex; flex-wrap: wrap; align-items: center; gap: 16px clamp(28px, 2.2vw, 40px); }
+.inicio-acoes .botao, .inicio-acoes .link-claro { font-size: clamp(12.5px, .82vw, 16px); letter-spacing: .1em; }
+.inicio-acoes .botao { min-height: clamp(52px, 3.5vw, 68px); padding: 0 clamp(28px, 2.2vw, 42px); }
+.inicio-selo { margin: clamp(32px, 2.6vw, 50px) 0 0; font-size: clamp(12px, .82vw, 16px); font-weight: 500; letter-spacing: .25em; text-transform: uppercase; color: var(--claro-suave); }
 .inicio :focus-visible { outline-color: #fff; }
 
-/* Metade direita: fundo de arquitetura com o recorte da Amariles apoiado na base */
-.inicio-foto { position: relative; min-height: 460px; background: var(--azul-escuro) url('/images/fundo.jpg') center 20% / cover no-repeat; display: flex; align-items: flex-end; justify-content: center; }
-.inicio-foto img { position: relative; width: auto; height: 94%; max-height: 760px; object-fit: contain; object-position: bottom; }
+/* Foto: arquitetura + recorte da Amariles ocupando a metade direita */
+.inicio-foto { position: absolute; z-index: 0; top: 0; right: 0; bottom: 0; width: 52%; overflow: hidden; background: url('/images/fundo.jpg') center 20% / cover no-repeat; display: flex; align-items: flex-end; justify-content: center; }
+/* Foto ampliada e deslocada como na referência: rosto à esquerda do centro da metade direita */
+.inicio-foto img { position: absolute; top: 5%; left: -12%; width: auto; height: 126%; max-width: none; }
 
+/* Degradê só na beirada esquerda da foto, fundindo com o azul */
+.inicio-foto::after { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background: linear-gradient(90deg,
+    var(--azul-escuro) 0%,
+    rgba(72, 92, 107, .9) 6%,
+    rgba(72, 92, 107, .55) 16%,
+    rgba(72, 92, 107, .18) 26%,
+    rgba(72, 92, 107, 0) 34%); }
+
+/* Abaixo de 1200px o título e o parágrafo passam a quebrar sozinhos */
+@media (max-width: 1200px) {
+  .inicio .quebra { display: none; }
+  .inicio h1 { text-wrap: balance; }
+}
+
+/* Celular e tablet: foto em cima (logo abaixo do cabeçalho) e textos embaixo,
+   com o degradê na base da foto fundindo com o azul */
 @media (max-width: 860px) {
-  .inicio { grid-template-columns: minmax(0, 1fr); min-height: 0; }
-  .inicio-texto { padding: 48px var(--gutter) 40px; }
-  .inicio-logo { width: min(80%, 300px); margin-bottom: 28px; }
-  .inicio-foto { min-height: 0; height: min(110vw, 560px); }
-  .inicio-foto img { height: 96%; }
+  .inicio { flex-direction: column; align-items: stretch; }
+  .inicio-foto { order: -1; position: relative; width: auto; height: min(112vw, 620px); }
+  .inicio-foto img { position: relative; top: auto; left: auto; height: 100%; }
+  .inicio-foto::after { background: linear-gradient(0deg, var(--azul-escuro) 0%, rgba(72, 92, 107, .75) 10%, rgba(72, 92, 107, 0) 34%); }
+  .inicio-texto { width: auto; margin-top: -8px; padding: 8px var(--gutter) 56px; }
+  .inicio-logo { width: min(72%, 280px); }
+  .inicio .fio { margin: 28px 0 32px; }
+  .inicio h1 { font-size: clamp(32px, 8.4vw, 40px); }
+  .inicio-apoio { font-size: 16.5px; }
 }
 
 @media (max-width: 520px) {
