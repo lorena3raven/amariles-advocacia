@@ -46,5 +46,6 @@
 
   --largura: 1200px;
   --gutter: max(5vw, 20px);
-  --topo: 88px;             /* altura do cabeçalho */
+  --recuo: clamp(20px, 7.6vw, 150px); /* margem lateral das seções (igual à do topo na referência) */
+  --topo: clamp(88px, 8.3vw, 156px); /* altura do cabeçalho (cresce com a tela, como na referência) */
 }

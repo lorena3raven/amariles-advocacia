@@ -1,17 +1,17 @@
 /* Cabeçalho: off-white, logo colorida, menu e botão "Fale conosco" (como na prévia) */
 .topo { position: sticky; top: 0; z-index: 50; background: var(--papel); border-bottom: 1px solid var(--fendi); transition: box-shadow .25s; }
 .topo.rolado { box-shadow: 0 10px 30px -20px rgba(38, 49, 58, .45); }
-.topo-in { max-width: var(--largura); height: var(--topo); margin: 0 auto; padding: 0 var(--gutter); display: flex; align-items: center; gap: 36px; }
+.topo-in { height: var(--topo); padding: 0 clamp(20px, 7.6vw, 150px); display: flex; align-items: center; gap: clamp(24px, 2.4vw, 46px); }
 .marca { margin-right: auto; display: flex; }
-.marca-img { height: 62px; width: auto; }
+.marca-img { height: clamp(56px, 5.3vw, 104px); width: auto; }
 
-.menu ul { list-style: none; margin: 0; padding: 0; display: flex; gap: clamp(18px, 2.6vw, 40px); }
-.menu a { display: block; padding: 10px 0; font-size: 14px; font-weight: 500; color: var(--tinta-suave); text-decoration: none; letter-spacing: .02em; position: relative; }
+.menu ul { list-style: none; margin: 0; padding: 0; display: flex; gap: clamp(18px, 2.35vw, 46px); }
+.menu a { display: block; padding: 10px 0; font-size: clamp(14px, .9vw, 17px); font-weight: 500; color: var(--tinta-suave); text-decoration: none; letter-spacing: .08em; position: relative; }
 .menu a::after { content: ""; position: absolute; left: 0; right: 0; bottom: 4px; height: 1px; background: var(--fendi-escuro); transform: scaleX(0); transition: transform .2s; }
 .menu a:hover, .menu a[aria-current="true"] { color: var(--azul); }
 .menu a:hover::after, .menu a[aria-current="true"]::after { transform: scaleX(1); }
 
-.botao-topo { min-height: 44px; padding: 10px 22px; font-size: 12px; white-space: nowrap; }
+.botao-topo { min-height: clamp(44px, 2.85vw, 56px); padding: 0 clamp(20px, 1.6vw, 30px); font-size: clamp(13px, .9vw, 17px); letter-spacing: .08em; text-transform: none; white-space: nowrap; }
 
 /* Botão do menu (celular) */
 .menu-botao { display: none; align-items: center; gap: 10px; min-height: 44px; padding: 0 14px; background: none; border: 1px solid var(--fendi-escuro); color: var(--azul); font: 500 14px var(--sans); cursor: pointer; }
