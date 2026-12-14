@@ -105,6 +105,4 @@ Os arquivos otimizados estarão na pasta `dist/`.
 ---
 
 <div align="center">
-  <p>Desenvolvido por <strong>Paula Melo</strong></p>
-  <p>📧 Contato: <a href="mailto:paulamelo2404@gmail.com">paulamelo2404@gmail.com</a></p>
-</div>
+  <p>Desenvolvido por <strong>Paula Melo</strong></p> e <strong>Lorena Ravena</strong></p>
